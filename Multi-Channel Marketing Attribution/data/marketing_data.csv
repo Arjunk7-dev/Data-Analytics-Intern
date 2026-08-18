@@ -1,0 +1,1763 @@
+Customer_ID,Date,Marketing_Channel,Campaign,Touchpoint,Conversion,Revenue,Cost
+1,2026-02-27,Google Ads,Search Campaign,1,0,0.0,8.07
+1,2026-02-28,Facebook Ads,Lead Generation,2,1,98.12,22.71
+2,2026-06-16,Facebook Ads,Retargeting,1,0,0.0,17.59
+2,2026-06-17,Email,Newsletter,2,0,0.0,22.68
+2,2026-06-18,Instagram,Reels Campaign,3,0,0.0,27.76
+3,2026-01-25,Facebook Ads,Retargeting,1,0,0.0,15.32
+3,2026-01-26,Google Ads,Performance Max,2,0,0.0,29.21
+3,2026-01-27,YouTube,Product Demo,3,0,0.0,21.09
+3,2026-01-28,Facebook Ads,Retargeting,4,0,0.0,7.36
+3,2026-01-29,Google Ads,Performance Max,5,1,432.56,29.88
+4,2026-03-16,Email,Newsletter,1,0,0.0,30.66
+4,2026-03-17,Google Ads,Performance Max,2,0,0.0,16.4
+4,2026-03-18,Facebook Ads,Retargeting,3,0,0.0,24.07
+5,2026-06-24,Facebook Ads,Lead Generation,1,0,0.0,23.27
+5,2026-06-25,Facebook Ads,Lead Generation,2,0,0.0,21.02
+5,2026-06-26,Facebook Ads,Retargeting,3,0,0.0,9.9
+6,2026-01-15,YouTube,Product Demo,1,0,0.0,5.96
+6,2026-01-16,Email,Newsletter,2,0,0.0,17.03
+6,2026-01-17,Instagram,Influencer Campaign,3,0,0.0,11.33
+6,2026-01-18,Email,Product Promotion,4,1,364.56,11.38
+7,2026-03-09,Facebook Ads,Retargeting,1,0,0.0,17.85
+7,2026-03-10,Facebook Ads,Lead Generation,2,0,0.0,15.86
+7,2026-03-11,Instagram,Reels Campaign,3,0,0.0,20.29
+8,2026-02-10,YouTube,Video Awareness,1,0,0.0,17.66
+8,2026-02-11,Google Ads,Performance Max,2,0,0.0,16.54
+9,2026-06-24,YouTube,Product Demo,1,0,0.0,27.53
+9,2026-06-25,YouTube,Product Demo,2,0,0.0,8.35
+9,2026-06-26,Google Ads,Search Campaign,3,0,0.0,9.74
+9,2026-06-27,Email,Product Promotion,4,0,0.0,33.61
+10,2026-06-13,Instagram,Influencer Campaign,1,0,0.0,10.97
+10,2026-06-14,Google Ads,Search Campaign,2,0,0.0,27.88
+10,2026-06-15,Email,Product Promotion,3,0,0.0,22.97
+11,2026-03-20,Google Ads,Search Campaign,1,0,0.0,12.23
+11,2026-03-21,Facebook Ads,Lead Generation,2,1,357.01,7.57
+12,2026-03-09,Google Ads,Search Campaign,1,0,0.0,23.2
+12,2026-03-10,Instagram,Reels Campaign,2,0,0.0,32.87
+12,2026-03-11,Instagram,Influencer Campaign,3,0,0.0,26.39
+13,2026-03-28,Instagram,Reels Campaign,1,0,0.0,21.62
+13,2026-03-29,Instagram,Reels Campaign,2,0,0.0,5.22
+13,2026-03-30,Google Ads,Search Campaign,3,0,0.0,11.87
+13,2026-03-31,Facebook Ads,Lead Generation,4,1,120.39,30.79
+14,2026-05-27,Email,Product Promotion,1,0,0.0,12.29
+14,2026-05-28,Facebook Ads,Lead Generation,2,0,0.0,29.22
+14,2026-05-29,Google Ads,Performance Max,3,0,0.0,7.83
+14,2026-05-30,YouTube,Product Demo,4,0,0.0,15.63
+15,2026-03-28,YouTube,Video Awareness,1,0,0.0,8.28
+15,2026-03-29,Google Ads,Performance Max,2,0,0.0,10.71
+15,2026-03-30,Email,Newsletter,3,0,0.0,9.21
+15,2026-03-31,Email,Newsletter,4,0,0.0,13.36
+15,2026-04-01,Google Ads,Search Campaign,5,0,0.0,31.23
+16,2026-01-04,YouTube,Video Awareness,1,0,0.0,32.79
+16,2026-01-05,YouTube,Product Demo,2,0,0.0,9.99
+16,2026-01-06,Google Ads,Performance Max,3,0,0.0,19.44
+16,2026-01-07,Email,Newsletter,4,0,0.0,32.07
+16,2026-01-08,Instagram,Influencer Campaign,5,0,0.0,16.37
+17,2026-05-23,YouTube,Video Awareness,1,0,0.0,19.6
+17,2026-05-24,Email,Newsletter,2,0,0.0,13.9
+17,2026-05-25,Facebook Ads,Lead Generation,3,0,0.0,22.38
+17,2026-05-26,Email,Newsletter,4,0,0.0,27.44
+18,2026-05-16,Instagram,Reels Campaign,1,0,0.0,33.82
+18,2026-05-17,Instagram,Reels Campaign,2,1,119.06,30.54
+19,2026-05-29,Instagram,Influencer Campaign,1,0,0.0,23.58
+19,2026-05-30,YouTube,Product Demo,2,0,0.0,24.72
+19,2026-05-31,Instagram,Reels Campaign,3,0,0.0,33.04
+20,2026-03-22,Facebook Ads,Lead Generation,1,0,0.0,33.07
+20,2026-03-23,Facebook Ads,Lead Generation,2,0,0.0,18.75
+20,2026-03-24,Email,Newsletter,3,0,0.0,7.2
+20,2026-03-25,Facebook Ads,Lead Generation,4,0,0.0,20.18
+21,2026-05-20,YouTube,Video Awareness,1,0,0.0,23.35
+21,2026-05-21,YouTube,Product Demo,2,0,0.0,25.04
+21,2026-05-22,Facebook Ads,Lead Generation,3,0,0.0,32.95
+21,2026-05-23,Google Ads,Search Campaign,4,0,0.0,33.17
+22,2026-06-04,Google Ads,Performance Max,1,0,0.0,15.29
+22,2026-06-05,Google Ads,Performance Max,2,0,0.0,20.16
+22,2026-06-06,Instagram,Reels Campaign,3,0,0.0,32.16
+22,2026-06-07,Facebook Ads,Retargeting,4,1,321.44,7.77
+23,2026-06-13,Google Ads,Performance Max,1,0,0.0,9.85
+23,2026-06-14,Email,Product Promotion,2,0,0.0,21.55
+24,2026-06-26,Google Ads,Performance Max,1,0,0.0,21.37
+24,2026-06-27,YouTube,Video Awareness,2,0,0.0,22.48
+25,2026-04-02,Google Ads,Search Campaign,1,0,0.0,12.49
+25,2026-04-03,Facebook Ads,Retargeting,2,0,0.0,15.61
+25,2026-04-04,YouTube,Video Awareness,3,0,0.0,34.22
+25,2026-04-05,Email,Newsletter,4,0,0.0,32.77
+25,2026-04-06,YouTube,Video Awareness,5,1,636.44,30.94
+26,2026-03-05,Google Ads,Search Campaign,1,0,0.0,28.62
+26,2026-03-06,Email,Newsletter,2,0,0.0,16.48
+26,2026-03-07,Facebook Ads,Lead Generation,3,0,0.0,30.76
+26,2026-03-08,YouTube,Product Demo,4,0,0.0,10.99
+26,2026-03-09,YouTube,Video Awareness,5,1,547.71,15.49
+27,2026-01-18,Google Ads,Performance Max,1,0,0.0,13.37
+27,2026-01-19,Google Ads,Performance Max,2,0,0.0,25.39
+27,2026-01-20,Facebook Ads,Lead Generation,3,0,0.0,33.18
+28,2026-04-22,Google Ads,Performance Max,1,0,0.0,28.59
+28,2026-04-23,YouTube,Video Awareness,2,0,0.0,23.19
+28,2026-04-24,Facebook Ads,Lead Generation,3,0,0.0,16.56
+28,2026-04-25,Google Ads,Search Campaign,4,1,484.01,12.64
+29,2026-03-26,Facebook Ads,Lead Generation,1,0,0.0,24.9
+29,2026-03-27,Google Ads,Performance Max,2,0,0.0,26.59
+29,2026-03-28,Email,Product Promotion,3,0,0.0,20.21
+30,2026-04-08,Instagram,Influencer Campaign,1,0,0.0,32.08
+30,2026-04-09,Facebook Ads,Lead Generation,2,0,0.0,17.18
+30,2026-04-10,Google Ads,Search Campaign,3,0,0.0,14.12
+30,2026-04-11,Instagram,Influencer Campaign,4,0,0.0,17.9
+31,2026-02-13,Instagram,Influencer Campaign,1,0,0.0,13.51
+31,2026-02-14,Email,Newsletter,2,0,0.0,7.8
+31,2026-02-15,Instagram,Reels Campaign,3,0,0.0,25.18
+31,2026-02-16,Email,Newsletter,4,0,0.0,29.2
+31,2026-02-17,YouTube,Video Awareness,5,0,0.0,5.73
+32,2026-06-28,Email,Newsletter,1,0,0.0,16.99
+32,2026-06-29,Email,Newsletter,2,0,0.0,24.68
+32,2026-06-30,Instagram,Reels Campaign,3,0,0.0,31.78
+32,2026-07-01,YouTube,Video Awareness,4,0,0.0,28.35
+32,2026-07-02,Instagram,Influencer Campaign,5,0,0.0,10.28
+33,2026-02-01,Instagram,Influencer Campaign,1,0,0.0,29.04
+33,2026-02-02,YouTube,Product Demo,2,0,0.0,33.5
+34,2026-03-08,YouTube,Product Demo,1,0,0.0,30.2
+34,2026-03-09,Instagram,Influencer Campaign,2,0,0.0,27.97
+34,2026-03-10,YouTube,Product Demo,3,0,0.0,23.8
+34,2026-03-11,Email,Product Promotion,4,0,0.0,18.2
+34,2026-03-12,Instagram,Influencer Campaign,5,0,0.0,12.03
+35,2026-02-09,YouTube,Product Demo,1,0,0.0,6.93
+35,2026-02-10,Google Ads,Performance Max,2,0,0.0,14.93
+35,2026-02-11,Google Ads,Search Campaign,3,0,0.0,17.47
+35,2026-02-12,Facebook Ads,Retargeting,4,0,0.0,29.99
+36,2026-04-08,YouTube,Product Demo,1,0,0.0,33.28
+36,2026-04-09,Email,Product Promotion,2,0,0.0,27.6
+37,2026-04-10,Instagram,Influencer Campaign,1,0,0.0,25.37
+37,2026-04-11,Facebook Ads,Retargeting,2,0,0.0,26.73
+37,2026-04-12,Instagram,Reels Campaign,3,1,639.01,32.59
+38,2026-02-16,Instagram,Reels Campaign,1,0,0.0,16.37
+38,2026-02-17,Email,Product Promotion,2,0,0.0,18.64
+38,2026-02-18,Google Ads,Performance Max,3,0,0.0,27.84
+38,2026-02-19,Instagram,Influencer Campaign,4,0,0.0,13.35
+38,2026-02-20,YouTube,Video Awareness,5,1,126.69,12.57
+39,2026-06-16,YouTube,Video Awareness,1,0,0.0,33.72
+39,2026-06-17,Facebook Ads,Lead Generation,2,1,621.28,27.63
+40,2026-05-02,Email,Newsletter,1,0,0.0,21.92
+40,2026-05-03,Facebook Ads,Retargeting,2,0,0.0,18.95
+41,2026-02-11,Google Ads,Search Campaign,1,0,0.0,8.24
+41,2026-02-12,Email,Product Promotion,2,0,0.0,32.87
+41,2026-02-13,Email,Newsletter,3,0,0.0,16.9
+41,2026-02-14,Google Ads,Search Campaign,4,0,0.0,7.28
+42,2026-06-25,Email,Newsletter,1,0,0.0,8.63
+42,2026-06-26,Facebook Ads,Retargeting,2,0,0.0,15.42
+43,2026-05-06,Google Ads,Performance Max,1,0,0.0,33.82
+43,2026-05-07,Email,Product Promotion,2,0,0.0,26.22
+43,2026-05-08,Google Ads,Performance Max,3,0,0.0,10.28
+43,2026-05-09,Instagram,Influencer Campaign,4,1,604.18,23.48
+44,2026-01-23,Instagram,Influencer Campaign,1,0,0.0,18.52
+44,2026-01-24,Email,Product Promotion,2,0,0.0,22.1
+44,2026-01-25,Facebook Ads,Retargeting,3,0,0.0,15.09
+44,2026-01-26,YouTube,Video Awareness,4,0,0.0,30.53
+44,2026-01-27,YouTube,Product Demo,5,1,282.25,19.63
+45,2026-05-13,Facebook Ads,Retargeting,1,0,0.0,7.57
+45,2026-05-14,Instagram,Reels Campaign,2,0,0.0,19.66
+45,2026-05-15,YouTube,Product Demo,3,0,0.0,25.72
+45,2026-05-16,Instagram,Reels Campaign,4,0,0.0,18.45
+46,2026-03-04,Facebook Ads,Retargeting,1,0,0.0,22.45
+46,2026-03-05,Instagram,Influencer Campaign,2,1,275.94,21.6
+47,2026-02-19,Email,Newsletter,1,0,0.0,27.29
+47,2026-02-20,Facebook Ads,Retargeting,2,0,0.0,10.75
+47,2026-02-21,Facebook Ads,Retargeting,3,0,0.0,13.29
+47,2026-02-22,Google Ads,Performance Max,4,1,554.6,34.42
+48,2026-02-02,Facebook Ads,Retargeting,1,0,0.0,34.23
+48,2026-02-03,Facebook Ads,Lead Generation,2,0,0.0,25.92
+48,2026-02-04,Email,Newsletter,3,1,509.09,24.14
+49,2026-04-23,Instagram,Influencer Campaign,1,0,0.0,33.96
+49,2026-04-24,Instagram,Reels Campaign,2,1,352.31,33.23
+50,2026-03-19,Instagram,Influencer Campaign,1,0,0.0,12.45
+50,2026-03-20,Instagram,Reels Campaign,2,0,0.0,23.19
+50,2026-03-21,Email,Product Promotion,3,0,0.0,28.27
+50,2026-03-22,Google Ads,Performance Max,4,0,0.0,18.52
+50,2026-03-23,YouTube,Product Demo,5,1,415.46,13.92
+51,2026-02-23,Instagram,Reels Campaign,1,0,0.0,12.94
+51,2026-02-24,Google Ads,Search Campaign,2,0,0.0,9.71
+51,2026-02-25,YouTube,Video Awareness,3,0,0.0,21.56
+51,2026-02-26,Google Ads,Performance Max,4,0,0.0,5.08
+52,2026-06-25,Facebook Ads,Lead Generation,1,0,0.0,12.94
+52,2026-06-26,Facebook Ads,Lead Generation,2,0,0.0,17.75
+52,2026-06-27,Email,Product Promotion,3,0,0.0,24.43
+52,2026-06-28,Email,Newsletter,4,0,0.0,29.8
+52,2026-06-29,Instagram,Influencer Campaign,5,1,531.8,6.79
+53,2026-05-07,Google Ads,Performance Max,1,0,0.0,22.94
+53,2026-05-08,Email,Product Promotion,2,0,0.0,27.04
+53,2026-05-09,Email,Newsletter,3,0,0.0,5.78
+53,2026-05-10,YouTube,Video Awareness,4,0,0.0,33.86
+53,2026-05-11,Instagram,Influencer Campaign,5,0,0.0,34.99
+54,2026-05-13,Email,Newsletter,1,0,0.0,32.48
+54,2026-05-14,Google Ads,Performance Max,2,0,0.0,34.91
+55,2026-02-11,YouTube,Product Demo,1,0,0.0,25.81
+55,2026-02-12,Instagram,Influencer Campaign,2,0,0.0,24.88
+55,2026-02-13,Instagram,Reels Campaign,3,0,0.0,29.41
+55,2026-02-14,Facebook Ads,Retargeting,4,0,0.0,18.64
+55,2026-02-15,Google Ads,Performance Max,5,1,146.08,12.57
+56,2026-04-16,Email,Product Promotion,1,0,0.0,20.55
+56,2026-04-17,Instagram,Reels Campaign,2,1,513.19,23.76
+57,2026-02-01,Instagram,Reels Campaign,1,0,0.0,23.9
+57,2026-02-02,YouTube,Product Demo,2,0,0.0,26.29
+57,2026-02-03,Instagram,Influencer Campaign,3,0,0.0,21.53
+57,2026-02-04,Email,Newsletter,4,1,645.59,7.8
+58,2026-03-11,YouTube,Product Demo,1,0,0.0,19.47
+58,2026-03-12,Email,Newsletter,2,0,0.0,12.31
+58,2026-03-13,Google Ads,Search Campaign,3,0,0.0,16.51
+58,2026-03-14,YouTube,Product Demo,4,0,0.0,30.92
+58,2026-03-15,Facebook Ads,Retargeting,5,0,0.0,28.18
+59,2026-03-18,YouTube,Product Demo,1,0,0.0,22.4
+59,2026-03-19,Instagram,Influencer Campaign,2,0,0.0,30.96
+59,2026-03-20,YouTube,Product Demo,3,0,0.0,21.16
+59,2026-03-21,Facebook Ads,Retargeting,4,0,0.0,14.97
+60,2026-04-16,YouTube,Product Demo,1,0,0.0,27.34
+60,2026-04-17,YouTube,Video Awareness,2,0,0.0,16.58
+60,2026-04-18,YouTube,Video Awareness,3,0,0.0,19.86
+60,2026-04-19,Facebook Ads,Retargeting,4,0,0.0,8.79
+60,2026-04-20,Facebook Ads,Retargeting,5,1,578.29,31.09
+61,2026-02-06,Instagram,Reels Campaign,1,0,0.0,24.64
+61,2026-02-07,Instagram,Influencer Campaign,2,0,0.0,7.24
+62,2026-06-22,Email,Product Promotion,1,0,0.0,16.4
+62,2026-06-23,Facebook Ads,Retargeting,2,0,0.0,23.8
+62,2026-06-24,Google Ads,Search Campaign,3,0,0.0,31.17
+62,2026-06-25,Facebook Ads,Lead Generation,4,0,0.0,23.52
+63,2026-06-12,YouTube,Video Awareness,1,0,0.0,8.02
+63,2026-06-13,Email,Newsletter,2,0,0.0,25.82
+63,2026-06-14,Instagram,Reels Campaign,3,0,0.0,6.38
+63,2026-06-15,Google Ads,Performance Max,4,0,0.0,13.8
+64,2026-01-21,Google Ads,Search Campaign,1,0,0.0,16.48
+64,2026-01-22,Instagram,Reels Campaign,2,0,0.0,19.93
+64,2026-01-23,Instagram,Influencer Campaign,3,0,0.0,11.97
+64,2026-01-24,Email,Newsletter,4,0,0.0,18.79
+64,2026-01-25,Google Ads,Performance Max,5,0,0.0,31.97
+65,2026-05-31,Email,Product Promotion,1,0,0.0,33.86
+65,2026-06-01,Google Ads,Performance Max,2,0,0.0,18.71
+65,2026-06-02,Instagram,Influencer Campaign,3,0,0.0,10.98
+65,2026-06-03,Facebook Ads,Retargeting,4,1,140.79,30.6
+66,2026-06-18,Instagram,Reels Campaign,1,0,0.0,5.24
+66,2026-06-19,YouTube,Product Demo,2,0,0.0,32.32
+66,2026-06-20,Facebook Ads,Retargeting,3,0,0.0,29.99
+66,2026-06-21,YouTube,Video Awareness,4,0,0.0,28.27
+67,2026-06-18,Facebook Ads,Lead Generation,1,0,0.0,9.1
+67,2026-06-19,Google Ads,Search Campaign,2,0,0.0,32.1
+67,2026-06-20,Facebook Ads,Retargeting,3,0,0.0,14.27
+67,2026-06-21,Email,Product Promotion,4,0,0.0,6.0
+68,2026-02-14,Google Ads,Performance Max,1,0,0.0,28.6
+68,2026-02-15,Facebook Ads,Retargeting,2,0,0.0,20.93
+68,2026-02-16,Email,Product Promotion,3,1,226.47,29.91
+69,2026-02-06,Email,Product Promotion,1,0,0.0,11.77
+69,2026-02-07,Facebook Ads,Retargeting,2,0,0.0,34.02
+69,2026-02-08,Google Ads,Performance Max,3,0,0.0,7.71
+69,2026-02-09,YouTube,Video Awareness,4,0,0.0,5.42
+70,2026-04-06,Facebook Ads,Lead Generation,1,0,0.0,12.01
+70,2026-04-07,Email,Product Promotion,2,0,0.0,23.59
+70,2026-04-08,Facebook Ads,Lead Generation,3,0,0.0,32.46
+70,2026-04-09,Facebook Ads,Retargeting,4,0,0.0,24.43
+70,2026-04-10,Email,Product Promotion,5,1,252.25,32.28
+71,2026-03-19,Google Ads,Search Campaign,1,0,0.0,8.48
+71,2026-03-20,YouTube,Video Awareness,2,0,0.0,31.62
+72,2026-02-09,Instagram,Influencer Campaign,1,0,0.0,24.65
+72,2026-02-10,Email,Product Promotion,2,0,0.0,23.47
+72,2026-02-11,Email,Product Promotion,3,0,0.0,5.98
+72,2026-02-12,YouTube,Product Demo,4,0,0.0,11.52
+72,2026-02-13,Instagram,Influencer Campaign,5,0,0.0,33.52
+73,2026-06-15,YouTube,Video Awareness,1,0,0.0,16.94
+73,2026-06-16,Facebook Ads,Retargeting,2,1,620.94,34.05
+74,2026-06-02,Email,Product Promotion,1,0,0.0,6.52
+74,2026-06-03,Email,Newsletter,2,0,0.0,12.31
+75,2026-02-25,Google Ads,Search Campaign,1,0,0.0,11.99
+75,2026-02-26,Email,Newsletter,2,0,0.0,28.66
+75,2026-02-27,Facebook Ads,Lead Generation,3,0,0.0,13.32
+76,2026-01-07,Instagram,Reels Campaign,1,0,0.0,15.75
+76,2026-01-08,Email,Newsletter,2,0,0.0,22.67
+76,2026-01-09,Google Ads,Performance Max,3,1,109.87,10.23
+77,2026-04-03,Email,Newsletter,1,0,0.0,8.27
+77,2026-04-04,Instagram,Reels Campaign,2,0,0.0,33.36
+78,2026-04-13,Instagram,Influencer Campaign,1,0,0.0,8.24
+78,2026-04-14,YouTube,Video Awareness,2,0,0.0,7.2
+78,2026-04-15,Google Ads,Search Campaign,3,0,0.0,14.66
+78,2026-04-16,Instagram,Influencer Campaign,4,0,0.0,6.97
+79,2026-04-21,Facebook Ads,Lead Generation,1,0,0.0,26.05
+79,2026-04-22,Instagram,Reels Campaign,2,0,0.0,17.9
+79,2026-04-23,Facebook Ads,Retargeting,3,0,0.0,17.41
+79,2026-04-24,Instagram,Influencer Campaign,4,1,495.88,16.96
+80,2026-01-24,Facebook Ads,Lead Generation,1,0,0.0,7.8
+80,2026-01-25,Facebook Ads,Retargeting,2,0,0.0,27.34
+80,2026-01-26,YouTube,Video Awareness,3,0,0.0,29.35
+80,2026-01-27,Email,Product Promotion,4,0,0.0,22.59
+80,2026-01-28,Instagram,Influencer Campaign,5,0,0.0,25.1
+81,2026-01-14,YouTube,Product Demo,1,0,0.0,23.01
+81,2026-01-15,YouTube,Video Awareness,2,0,0.0,8.11
+81,2026-01-16,Instagram,Influencer Campaign,3,0,0.0,9.64
+81,2026-01-17,YouTube,Video Awareness,4,0,0.0,11.73
+82,2026-04-20,YouTube,Video Awareness,1,0,0.0,34.24
+82,2026-04-21,Facebook Ads,Retargeting,2,0,0.0,23.27
+82,2026-04-22,Email,Product Promotion,3,0,0.0,5.87
+82,2026-04-23,Instagram,Influencer Campaign,4,0,0.0,26.08
+83,2026-01-18,Facebook Ads,Lead Generation,1,0,0.0,24.0
+83,2026-01-19,Google Ads,Search Campaign,2,0,0.0,7.75
+83,2026-01-20,Google Ads,Performance Max,3,0,0.0,16.29
+83,2026-01-21,Email,Product Promotion,4,1,290.93,15.23
+84,2026-06-08,YouTube,Product Demo,1,0,0.0,7.45
+84,2026-06-09,Google Ads,Performance Max,2,1,356.83,24.86
+85,2026-06-23,Facebook Ads,Retargeting,1,0,0.0,20.81
+85,2026-06-24,Email,Product Promotion,2,0,0.0,6.36
+85,2026-06-25,Google Ads,Search Campaign,3,0,0.0,34.53
+85,2026-06-26,Instagram,Influencer Campaign,4,0,0.0,5.23
+85,2026-06-27,Facebook Ads,Lead Generation,5,0,0.0,33.36
+86,2026-02-03,Facebook Ads,Retargeting,1,0,0.0,26.11
+86,2026-02-04,Google Ads,Search Campaign,2,0,0.0,7.16
+86,2026-02-05,Instagram,Influencer Campaign,3,0,0.0,18.09
+86,2026-02-06,Instagram,Influencer Campaign,4,0,0.0,32.63
+87,2026-03-25,Instagram,Influencer Campaign,1,0,0.0,33.43
+87,2026-03-26,Email,Product Promotion,2,0,0.0,29.96
+87,2026-03-27,Instagram,Reels Campaign,3,0,0.0,7.64
+87,2026-03-28,Google Ads,Performance Max,4,0,0.0,12.3
+87,2026-03-29,Google Ads,Performance Max,5,1,305.59,20.72
+88,2026-05-16,Facebook Ads,Retargeting,1,0,0.0,32.18
+88,2026-05-17,Email,Newsletter,2,0,0.0,15.53
+88,2026-05-18,Google Ads,Search Campaign,3,0,0.0,12.09
+88,2026-05-19,Email,Newsletter,4,0,0.0,12.68
+89,2026-06-10,Email,Product Promotion,1,0,0.0,27.63
+89,2026-06-11,Email,Product Promotion,2,0,0.0,25.43
+89,2026-06-12,Google Ads,Performance Max,3,0,0.0,30.93
+90,2026-03-12,Instagram,Reels Campaign,1,0,0.0,15.56
+90,2026-03-13,Instagram,Influencer Campaign,2,0,0.0,14.31
+90,2026-03-14,Email,Product Promotion,3,0,0.0,6.13
+91,2026-05-10,Google Ads,Search Campaign,1,0,0.0,22.41
+91,2026-05-11,YouTube,Video Awareness,2,0,0.0,18.49
+91,2026-05-12,YouTube,Product Demo,3,0,0.0,14.65
+91,2026-05-13,Email,Newsletter,4,0,0.0,20.04
+92,2026-02-14,Google Ads,Performance Max,1,0,0.0,26.23
+92,2026-02-15,YouTube,Video Awareness,2,0,0.0,20.72
+92,2026-02-16,Facebook Ads,Retargeting,3,0,0.0,15.92
+92,2026-02-17,Email,Product Promotion,4,0,0.0,16.62
+92,2026-02-18,Instagram,Influencer Campaign,5,1,109.85,25.37
+93,2026-04-09,Facebook Ads,Lead Generation,1,0,0.0,26.71
+93,2026-04-10,Instagram,Reels Campaign,2,1,412.16,15.0
+94,2026-01-22,Facebook Ads,Retargeting,1,0,0.0,16.3
+94,2026-01-23,Email,Newsletter,2,0,0.0,29.4
+94,2026-01-24,Email,Product Promotion,3,0,0.0,24.38
+94,2026-01-25,Google Ads,Performance Max,4,1,90.39,20.25
+95,2026-02-19,YouTube,Video Awareness,1,0,0.0,9.13
+95,2026-02-20,Facebook Ads,Lead Generation,2,0,0.0,13.87
+95,2026-02-21,Email,Newsletter,3,1,387.67,20.23
+96,2026-02-16,YouTube,Video Awareness,1,0,0.0,28.13
+96,2026-02-17,Email,Newsletter,2,0,0.0,26.64
+96,2026-02-18,Instagram,Reels Campaign,3,0,0.0,17.33
+96,2026-02-19,Google Ads,Performance Max,4,0,0.0,34.09
+97,2026-02-19,Facebook Ads,Retargeting,1,0,0.0,33.41
+97,2026-02-20,Facebook Ads,Retargeting,2,0,0.0,18.85
+97,2026-02-21,YouTube,Product Demo,3,0,0.0,28.34
+97,2026-02-22,Email,Newsletter,4,0,0.0,33.99
+97,2026-02-23,YouTube,Product Demo,5,1,158.89,29.04
+98,2026-05-22,Email,Newsletter,1,0,0.0,26.34
+98,2026-05-23,YouTube,Video Awareness,2,0,0.0,13.55
+99,2026-02-26,Instagram,Reels Campaign,1,0,0.0,31.54
+99,2026-02-27,Instagram,Influencer Campaign,2,0,0.0,17.45
+99,2026-02-28,YouTube,Video Awareness,3,0,0.0,20.06
+99,2026-03-01,Google Ads,Search Campaign,4,0,0.0,16.58
+100,2026-03-27,Facebook Ads,Retargeting,1,0,0.0,9.13
+100,2026-03-28,Facebook Ads,Retargeting,2,0,0.0,32.52
+100,2026-03-29,Google Ads,Search Campaign,3,0,0.0,25.88
+100,2026-03-30,Email,Product Promotion,4,0,0.0,27.77
+101,2026-06-05,Email,Product Promotion,1,0,0.0,8.34
+101,2026-06-06,YouTube,Video Awareness,2,0,0.0,12.13
+101,2026-06-07,Google Ads,Performance Max,3,0,0.0,6.43
+101,2026-06-08,Facebook Ads,Retargeting,4,0,0.0,24.17
+101,2026-06-09,Google Ads,Performance Max,5,0,0.0,6.88
+102,2026-02-06,Email,Product Promotion,1,0,0.0,5.05
+102,2026-02-07,Instagram,Reels Campaign,2,1,317.44,12.22
+103,2026-05-22,Google Ads,Search Campaign,1,0,0.0,31.2
+103,2026-05-23,Instagram,Influencer Campaign,2,0,0.0,24.07
+103,2026-05-24,Instagram,Reels Campaign,3,0,0.0,12.61
+103,2026-05-25,YouTube,Video Awareness,4,1,118.51,15.71
+104,2026-03-27,Email,Product Promotion,1,0,0.0,15.57
+104,2026-03-28,Email,Product Promotion,2,1,179.8,29.41
+105,2026-03-17,Email,Newsletter,1,0,0.0,28.73
+105,2026-03-18,YouTube,Product Demo,2,0,0.0,14.47
+105,2026-03-19,Google Ads,Performance Max,3,0,0.0,20.46
+105,2026-03-20,Email,Newsletter,4,0,0.0,12.6
+105,2026-03-21,Instagram,Reels Campaign,5,1,571.42,13.58
+106,2026-04-23,Facebook Ads,Lead Generation,1,0,0.0,16.6
+106,2026-04-24,Email,Product Promotion,2,0,0.0,19.89
+106,2026-04-25,Instagram,Influencer Campaign,3,0,0.0,16.02
+106,2026-04-26,Instagram,Influencer Campaign,4,0,0.0,29.03
+107,2026-02-16,Instagram,Reels Campaign,1,0,0.0,14.64
+107,2026-02-17,YouTube,Product Demo,2,0,0.0,14.84
+108,2026-04-25,Instagram,Influencer Campaign,1,0,0.0,31.1
+108,2026-04-26,Email,Product Promotion,2,0,0.0,23.45
+108,2026-04-27,Google Ads,Search Campaign,3,0,0.0,13.24
+108,2026-04-28,Instagram,Influencer Campaign,4,1,443.38,7.25
+109,2026-04-23,YouTube,Product Demo,1,0,0.0,7.02
+109,2026-04-24,Google Ads,Search Campaign,2,0,0.0,15.86
+109,2026-04-25,Email,Product Promotion,3,1,467.07,23.15
+110,2026-03-22,Instagram,Reels Campaign,1,0,0.0,12.49
+110,2026-03-23,Google Ads,Search Campaign,2,0,0.0,5.78
+110,2026-03-24,Google Ads,Performance Max,3,0,0.0,19.97
+110,2026-03-25,Facebook Ads,Lead Generation,4,0,0.0,32.41
+111,2026-06-27,Email,Newsletter,1,0,0.0,19.74
+111,2026-06-28,Email,Newsletter,2,0,0.0,9.07
+111,2026-06-29,Facebook Ads,Retargeting,3,0,0.0,18.56
+111,2026-06-30,Email,Product Promotion,4,0,0.0,34.92
+112,2026-02-10,Email,Newsletter,1,0,0.0,32.82
+112,2026-02-11,Instagram,Reels Campaign,2,0,0.0,28.81
+112,2026-02-12,Facebook Ads,Lead Generation,3,0,0.0,8.64
+112,2026-02-13,Facebook Ads,Lead Generation,4,0,0.0,28.76
+113,2026-06-06,Google Ads,Performance Max,1,0,0.0,6.97
+113,2026-06-07,Instagram,Influencer Campaign,2,0,0.0,34.99
+113,2026-06-08,Facebook Ads,Retargeting,3,0,0.0,20.77
+113,2026-06-09,YouTube,Video Awareness,4,0,0.0,29.7
+113,2026-06-10,Instagram,Influencer Campaign,5,0,0.0,8.76
+114,2026-03-30,Instagram,Reels Campaign,1,0,0.0,29.87
+114,2026-03-31,Email,Newsletter,2,1,153.55,28.03
+115,2026-02-11,Instagram,Influencer Campaign,1,0,0.0,26.28
+115,2026-02-12,Facebook Ads,Retargeting,2,1,375.77,33.42
+116,2026-05-22,Facebook Ads,Lead Generation,1,0,0.0,23.75
+116,2026-05-23,Email,Newsletter,2,1,176.12,20.08
+117,2026-05-25,Email,Newsletter,1,0,0.0,30.91
+117,2026-05-26,Email,Product Promotion,2,0,0.0,6.36
+117,2026-05-27,Email,Product Promotion,3,1,517.17,24.53
+118,2026-03-16,Instagram,Reels Campaign,1,0,0.0,14.06
+118,2026-03-17,Email,Product Promotion,2,0,0.0,29.14
+119,2026-04-29,Instagram,Influencer Campaign,1,0,0.0,23.2
+119,2026-04-30,Email,Product Promotion,2,0,0.0,30.84
+119,2026-05-01,Google Ads,Performance Max,3,0,0.0,27.03
+119,2026-05-02,Instagram,Influencer Campaign,4,1,154.54,34.26
+120,2026-03-10,Facebook Ads,Lead Generation,1,0,0.0,9.23
+120,2026-03-11,Instagram,Influencer Campaign,2,0,0.0,13.71
+121,2026-03-22,Facebook Ads,Retargeting,1,0,0.0,9.78
+121,2026-03-23,YouTube,Product Demo,2,0,0.0,19.96
+121,2026-03-24,Google Ads,Search Campaign,3,0,0.0,19.92
+121,2026-03-25,Facebook Ads,Retargeting,4,0,0.0,33.36
+121,2026-03-26,Instagram,Influencer Campaign,5,1,202.63,34.0
+122,2026-06-17,Google Ads,Search Campaign,1,0,0.0,13.57
+122,2026-06-18,Instagram,Influencer Campaign,2,0,0.0,30.42
+123,2026-04-04,YouTube,Video Awareness,1,0,0.0,6.53
+123,2026-04-05,Email,Product Promotion,2,0,0.0,15.88
+123,2026-04-06,Email,Product Promotion,3,1,367.43,7.21
+124,2026-04-06,Google Ads,Performance Max,1,0,0.0,15.17
+124,2026-04-07,Google Ads,Search Campaign,2,0,0.0,27.65
+125,2026-04-27,Instagram,Reels Campaign,1,0,0.0,31.79
+125,2026-04-28,Google Ads,Performance Max,2,0,0.0,14.84
+125,2026-04-29,Google Ads,Performance Max,3,0,0.0,9.88
+125,2026-04-30,Facebook Ads,Retargeting,4,0,0.0,22.81
+125,2026-05-01,Instagram,Reels Campaign,5,1,250.88,26.26
+126,2026-06-26,Facebook Ads,Retargeting,1,0,0.0,22.91
+126,2026-06-27,Google Ads,Search Campaign,2,0,0.0,34.01
+126,2026-06-28,Instagram,Influencer Campaign,3,0,0.0,26.64
+126,2026-06-29,Facebook Ads,Retargeting,4,0,0.0,10.12
+127,2026-06-29,YouTube,Product Demo,1,0,0.0,5.57
+127,2026-06-30,Facebook Ads,Retargeting,2,0,0.0,17.56
+127,2026-07-01,Instagram,Influencer Campaign,3,1,313.92,25.72
+128,2026-05-24,Email,Product Promotion,1,0,0.0,24.87
+128,2026-05-25,Instagram,Influencer Campaign,2,1,178.71,14.41
+129,2026-03-09,Email,Newsletter,1,0,0.0,10.77
+129,2026-03-10,YouTube,Product Demo,2,0,0.0,13.37
+129,2026-03-11,Email,Product Promotion,3,0,0.0,11.75
+129,2026-03-12,YouTube,Video Awareness,4,0,0.0,28.14
+130,2026-02-01,Facebook Ads,Retargeting,1,0,0.0,21.3
+130,2026-02-02,Facebook Ads,Lead Generation,2,0,0.0,29.55
+130,2026-02-03,YouTube,Product Demo,3,0,0.0,13.71
+130,2026-02-04,Email,Newsletter,4,0,0.0,33.66
+130,2026-02-05,Facebook Ads,Retargeting,5,0,0.0,15.39
+131,2026-05-24,Email,Newsletter,1,0,0.0,9.12
+131,2026-05-25,Facebook Ads,Lead Generation,2,0,0.0,12.27
+131,2026-05-26,YouTube,Video Awareness,3,0,0.0,24.14
+131,2026-05-27,Facebook Ads,Retargeting,4,0,0.0,8.01
+132,2026-04-15,Google Ads,Performance Max,1,0,0.0,31.42
+132,2026-04-16,Email,Newsletter,2,0,0.0,19.32
+132,2026-04-17,Google Ads,Performance Max,3,0,0.0,27.68
+132,2026-04-18,Instagram,Reels Campaign,4,0,0.0,14.64
+132,2026-04-19,YouTube,Video Awareness,5,0,0.0,32.24
+133,2026-02-14,Instagram,Reels Campaign,1,0,0.0,30.13
+133,2026-02-15,Email,Product Promotion,2,0,0.0,34.92
+133,2026-02-16,YouTube,Video Awareness,3,0,0.0,28.64
+134,2026-03-27,YouTube,Product Demo,1,0,0.0,34.67
+134,2026-03-28,Google Ads,Search Campaign,2,0,0.0,31.68
+134,2026-03-29,Instagram,Influencer Campaign,3,0,0.0,30.53
+134,2026-03-30,Google Ads,Performance Max,4,1,541.02,13.19
+135,2026-01-04,Email,Newsletter,1,0,0.0,28.72
+135,2026-01-05,Email,Product Promotion,2,0,0.0,10.26
+135,2026-01-06,Email,Product Promotion,3,0,0.0,29.81
+136,2026-02-05,Instagram,Reels Campaign,1,0,0.0,33.07
+136,2026-02-06,Google Ads,Search Campaign,2,0,0.0,12.82
+137,2026-06-17,Email,Newsletter,1,0,0.0,12.09
+137,2026-06-18,YouTube,Video Awareness,2,0,0.0,18.96
+137,2026-06-19,Facebook Ads,Retargeting,3,0,0.0,17.16
+137,2026-06-20,Email,Product Promotion,4,0,0.0,25.71
+137,2026-06-21,Google Ads,Search Campaign,5,1,205.88,16.03
+138,2026-05-01,Google Ads,Search Campaign,1,0,0.0,29.06
+138,2026-05-02,Email,Newsletter,2,0,0.0,27.86
+138,2026-05-03,Email,Product Promotion,3,0,0.0,20.77
+138,2026-05-04,Instagram,Reels Campaign,4,0,0.0,7.34
+138,2026-05-05,Instagram,Reels Campaign,5,0,0.0,6.85
+139,2026-06-24,Google Ads,Search Campaign,1,0,0.0,22.49
+139,2026-06-25,YouTube,Product Demo,2,0,0.0,31.97
+139,2026-06-26,Instagram,Influencer Campaign,3,1,338.46,29.26
+140,2026-03-07,Instagram,Reels Campaign,1,0,0.0,27.37
+140,2026-03-08,Instagram,Influencer Campaign,2,0,0.0,6.36
+140,2026-03-09,Email,Newsletter,3,0,0.0,26.01
+140,2026-03-10,Facebook Ads,Lead Generation,4,0,0.0,33.04
+140,2026-03-11,Google Ads,Performance Max,5,0,0.0,34.58
+141,2026-02-04,Facebook Ads,Retargeting,1,0,0.0,34.35
+141,2026-02-05,Google Ads,Performance Max,2,0,0.0,16.23
+142,2026-05-19,YouTube,Video Awareness,1,0,0.0,30.81
+142,2026-05-20,YouTube,Product Demo,2,0,0.0,10.35
+142,2026-05-21,Facebook Ads,Lead Generation,3,0,0.0,20.87
+142,2026-05-22,Email,Newsletter,4,0,0.0,30.04
+142,2026-05-23,Email,Product Promotion,5,1,343.91,34.35
+143,2026-01-29,YouTube,Video Awareness,1,0,0.0,24.81
+143,2026-01-30,Facebook Ads,Lead Generation,2,0,0.0,12.22
+143,2026-01-31,Facebook Ads,Lead Generation,3,0,0.0,8.03
+143,2026-02-01,Facebook Ads,Lead Generation,4,0,0.0,18.39
+143,2026-02-02,YouTube,Product Demo,5,1,105.21,12.34
+144,2026-02-05,Instagram,Influencer Campaign,1,0,0.0,13.68
+144,2026-02-06,Email,Product Promotion,2,0,0.0,22.32
+144,2026-02-07,Email,Newsletter,3,0,0.0,12.11
+145,2026-06-01,Instagram,Influencer Campaign,1,0,0.0,32.35
+145,2026-06-02,Facebook Ads,Lead Generation,2,0,0.0,21.68
+145,2026-06-03,Instagram,Influencer Campaign,3,0,0.0,34.17
+146,2026-05-18,Email,Product Promotion,1,0,0.0,30.48
+146,2026-05-19,Instagram,Reels Campaign,2,0,0.0,30.73
+146,2026-05-20,Facebook Ads,Lead Generation,3,0,0.0,29.17
+146,2026-05-21,Google Ads,Performance Max,4,0,0.0,21.87
+147,2026-01-21,Facebook Ads,Lead Generation,1,0,0.0,30.41
+147,2026-01-22,Facebook Ads,Lead Generation,2,0,0.0,21.07
+147,2026-01-23,Facebook Ads,Retargeting,3,0,0.0,6.55
+148,2026-05-31,YouTube,Product Demo,1,0,0.0,21.77
+148,2026-06-01,Google Ads,Performance Max,2,0,0.0,11.27
+149,2026-01-31,YouTube,Video Awareness,1,0,0.0,27.63
+149,2026-02-01,Google Ads,Search Campaign,2,0,0.0,25.87
+149,2026-02-02,YouTube,Video Awareness,3,0,0.0,16.9
+149,2026-02-03,YouTube,Product Demo,4,0,0.0,21.56
+150,2026-04-30,Instagram,Influencer Campaign,1,0,0.0,34.44
+150,2026-05-01,Email,Product Promotion,2,0,0.0,27.85
+150,2026-05-02,Facebook Ads,Retargeting,3,0,0.0,32.43
+150,2026-05-03,Facebook Ads,Lead Generation,4,0,0.0,14.39
+150,2026-05-04,YouTube,Video Awareness,5,1,206.13,21.88
+151,2026-05-29,Facebook Ads,Lead Generation,1,0,0.0,13.86
+151,2026-05-30,YouTube,Product Demo,2,0,0.0,14.9
+152,2026-03-07,Instagram,Influencer Campaign,1,0,0.0,19.66
+152,2026-03-08,Email,Product Promotion,2,0,0.0,18.82
+152,2026-03-09,Email,Product Promotion,3,0,0.0,10.08
+153,2026-01-16,YouTube,Video Awareness,1,0,0.0,30.17
+153,2026-01-17,Instagram,Reels Campaign,2,0,0.0,33.36
+153,2026-01-18,Email,Product Promotion,3,0,0.0,27.93
+154,2026-01-03,YouTube,Video Awareness,1,0,0.0,18.68
+154,2026-01-04,Facebook Ads,Retargeting,2,0,0.0,23.54
+154,2026-01-05,Email,Product Promotion,3,1,88.97,24.78
+155,2026-05-18,Google Ads,Performance Max,1,0,0.0,5.51
+155,2026-05-19,Email,Newsletter,2,0,0.0,29.19
+156,2026-03-03,YouTube,Product Demo,1,0,0.0,20.79
+156,2026-03-04,Instagram,Influencer Campaign,2,1,306.23,13.02
+157,2026-01-21,Instagram,Reels Campaign,1,0,0.0,30.75
+157,2026-01-22,Facebook Ads,Retargeting,2,0,0.0,7.81
+157,2026-01-23,Email,Product Promotion,3,0,0.0,16.32
+157,2026-01-24,Facebook Ads,Lead Generation,4,0,0.0,6.68
+157,2026-01-25,YouTube,Video Awareness,5,0,0.0,26.09
+158,2026-05-16,YouTube,Product Demo,1,0,0.0,11.89
+158,2026-05-17,Email,Newsletter,2,0,0.0,13.13
+158,2026-05-18,Facebook Ads,Retargeting,3,0,0.0,25.53
+158,2026-05-19,YouTube,Video Awareness,4,0,0.0,31.98
+158,2026-05-20,YouTube,Product Demo,5,0,0.0,10.38
+159,2026-04-12,YouTube,Video Awareness,1,0,0.0,13.98
+159,2026-04-13,Instagram,Influencer Campaign,2,0,0.0,22.0
+160,2026-01-21,Facebook Ads,Lead Generation,1,0,0.0,34.23
+160,2026-01-22,Email,Newsletter,2,0,0.0,7.93
+160,2026-01-23,Email,Product Promotion,3,0,0.0,30.16
+160,2026-01-24,Email,Product Promotion,4,0,0.0,23.16
+161,2026-04-02,Google Ads,Search Campaign,1,0,0.0,16.26
+161,2026-04-03,Facebook Ads,Retargeting,2,0,0.0,25.39
+161,2026-04-04,YouTube,Product Demo,3,0,0.0,7.57
+161,2026-04-05,Instagram,Reels Campaign,4,0,0.0,28.94
+162,2026-06-12,Facebook Ads,Retargeting,1,0,0.0,16.69
+162,2026-06-13,Facebook Ads,Retargeting,2,1,82.96,8.2
+163,2026-05-23,Facebook Ads,Lead Generation,1,0,0.0,8.1
+163,2026-05-24,Facebook Ads,Lead Generation,2,0,0.0,15.62
+163,2026-05-25,Google Ads,Performance Max,3,0,0.0,22.91
+163,2026-05-26,Google Ads,Search Campaign,4,0,0.0,30.91
+163,2026-05-27,Instagram,Influencer Campaign,5,0,0.0,13.76
+164,2026-03-04,Email,Product Promotion,1,0,0.0,10.09
+164,2026-03-05,Instagram,Influencer Campaign,2,0,0.0,10.09
+165,2026-03-18,Facebook Ads,Retargeting,1,0,0.0,7.31
+165,2026-03-19,Google Ads,Performance Max,2,0,0.0,33.33
+165,2026-03-20,Google Ads,Search Campaign,3,0,0.0,22.81
+165,2026-03-21,Facebook Ads,Lead Generation,4,0,0.0,18.74
+166,2026-03-26,Google Ads,Search Campaign,1,0,0.0,17.92
+166,2026-03-27,Facebook Ads,Lead Generation,2,0,0.0,14.01
+166,2026-03-28,YouTube,Video Awareness,3,0,0.0,19.37
+166,2026-03-29,Facebook Ads,Retargeting,4,0,0.0,33.94
+167,2026-03-25,Email,Product Promotion,1,0,0.0,29.49
+167,2026-03-26,Email,Newsletter,2,0,0.0,15.95
+167,2026-03-27,YouTube,Video Awareness,3,0,0.0,22.77
+167,2026-03-28,Email,Product Promotion,4,1,393.56,25.45
+168,2026-04-15,Instagram,Influencer Campaign,1,0,0.0,9.18
+168,2026-04-16,Facebook Ads,Lead Generation,2,0,0.0,12.26
+168,2026-04-17,Email,Product Promotion,3,0,0.0,26.46
+169,2026-05-30,Instagram,Influencer Campaign,1,0,0.0,20.2
+169,2026-05-31,Instagram,Influencer Campaign,2,0,0.0,21.31
+170,2026-06-20,Google Ads,Search Campaign,1,0,0.0,24.41
+170,2026-06-21,Facebook Ads,Retargeting,2,1,447.67,21.9
+171,2026-05-11,YouTube,Video Awareness,1,0,0.0,21.74
+171,2026-05-12,Instagram,Influencer Campaign,2,0,0.0,18.37
+171,2026-05-13,Google Ads,Search Campaign,3,0,0.0,18.89
+171,2026-05-14,Facebook Ads,Lead Generation,4,0,0.0,15.35
+172,2026-02-06,Google Ads,Search Campaign,1,0,0.0,15.29
+172,2026-02-07,Instagram,Influencer Campaign,2,0,0.0,20.63
+172,2026-02-08,YouTube,Product Demo,3,0,0.0,19.28
+172,2026-02-09,Google Ads,Performance Max,4,0,0.0,26.66
+172,2026-02-10,YouTube,Video Awareness,5,1,251.15,14.57
+173,2026-06-23,YouTube,Video Awareness,1,0,0.0,32.9
+173,2026-06-24,Email,Newsletter,2,0,0.0,20.48
+174,2026-02-17,Instagram,Influencer Campaign,1,0,0.0,24.72
+174,2026-02-18,YouTube,Video Awareness,2,0,0.0,5.88
+174,2026-02-19,Facebook Ads,Retargeting,3,0,0.0,18.49
+174,2026-02-20,Instagram,Reels Campaign,4,1,481.7,16.67
+175,2026-05-18,Email,Product Promotion,1,0,0.0,14.78
+175,2026-05-19,YouTube,Product Demo,2,0,0.0,8.42
+175,2026-05-20,Google Ads,Performance Max,3,0,0.0,20.83
+175,2026-05-21,Google Ads,Search Campaign,4,1,428.45,22.91
+176,2026-03-18,Facebook Ads,Lead Generation,1,0,0.0,22.71
+176,2026-03-19,Instagram,Reels Campaign,2,0,0.0,14.4
+176,2026-03-20,Google Ads,Search Campaign,3,0,0.0,14.16
+176,2026-03-21,Email,Newsletter,4,0,0.0,16.2
+177,2026-06-27,Instagram,Reels Campaign,1,0,0.0,32.92
+177,2026-06-28,Google Ads,Performance Max,2,0,0.0,21.65
+177,2026-06-29,Facebook Ads,Lead Generation,3,0,0.0,13.67
+177,2026-06-30,Google Ads,Performance Max,4,0,0.0,14.44
+177,2026-07-01,Email,Product Promotion,5,0,0.0,23.58
+178,2026-04-09,Instagram,Influencer Campaign,1,0,0.0,20.16
+178,2026-04-10,Google Ads,Performance Max,2,0,0.0,17.27
+179,2026-02-26,Email,Product Promotion,1,0,0.0,13.25
+179,2026-02-27,Instagram,Influencer Campaign,2,0,0.0,10.05
+179,2026-02-28,Google Ads,Performance Max,3,0,0.0,21.97
+179,2026-03-01,Instagram,Reels Campaign,4,0,0.0,21.49
+179,2026-03-02,Email,Product Promotion,5,1,232.7,22.18
+180,2026-02-25,Email,Newsletter,1,0,0.0,8.07
+180,2026-02-26,Instagram,Reels Campaign,2,0,0.0,13.93
+181,2026-03-02,Facebook Ads,Retargeting,1,0,0.0,27.13
+181,2026-03-03,YouTube,Product Demo,2,0,0.0,30.83
+181,2026-03-04,Google Ads,Search Campaign,3,0,0.0,9.98
+181,2026-03-05,YouTube,Video Awareness,4,0,0.0,28.55
+181,2026-03-06,Google Ads,Performance Max,5,1,404.94,29.16
+182,2026-03-10,Facebook Ads,Lead Generation,1,0,0.0,20.43
+182,2026-03-11,Email,Product Promotion,2,0,0.0,9.07
+182,2026-03-12,Facebook Ads,Retargeting,3,0,0.0,32.56
+183,2026-03-24,Email,Product Promotion,1,0,0.0,27.84
+183,2026-03-25,Google Ads,Performance Max,2,0,0.0,19.68
+183,2026-03-26,Google Ads,Performance Max,3,0,0.0,23.83
+184,2026-06-27,Google Ads,Performance Max,1,0,0.0,16.07
+184,2026-06-28,Email,Newsletter,2,0,0.0,14.82
+184,2026-06-29,Email,Newsletter,3,0,0.0,31.07
+184,2026-06-30,Instagram,Influencer Campaign,4,0,0.0,26.93
+184,2026-07-01,Email,Product Promotion,5,0,0.0,24.05
+185,2026-04-20,Email,Product Promotion,1,0,0.0,19.84
+185,2026-04-21,Facebook Ads,Retargeting,2,0,0.0,29.85
+186,2026-06-24,Instagram,Influencer Campaign,1,0,0.0,6.38
+186,2026-06-25,Instagram,Reels Campaign,2,0,0.0,5.49
+186,2026-06-26,Facebook Ads,Lead Generation,3,0,0.0,18.24
+187,2026-03-12,Facebook Ads,Lead Generation,1,0,0.0,15.81
+187,2026-03-13,Email,Newsletter,2,0,0.0,16.16
+187,2026-03-14,Google Ads,Performance Max,3,0,0.0,6.55
+187,2026-03-15,Email,Newsletter,4,0,0.0,26.78
+187,2026-03-16,Google Ads,Search Campaign,5,1,131.98,17.88
+188,2026-06-01,Facebook Ads,Lead Generation,1,0,0.0,25.4
+188,2026-06-02,Google Ads,Search Campaign,2,1,275.84,5.24
+189,2026-01-27,Email,Newsletter,1,0,0.0,31.43
+189,2026-01-28,Instagram,Reels Campaign,2,0,0.0,16.48
+189,2026-01-29,Facebook Ads,Lead Generation,3,0,0.0,24.25
+189,2026-01-30,Google Ads,Search Campaign,4,0,0.0,7.05
+189,2026-01-31,YouTube,Product Demo,5,1,173.55,23.31
+190,2026-06-25,Email,Newsletter,1,0,0.0,11.52
+190,2026-06-26,Google Ads,Search Campaign,2,0,0.0,9.2
+190,2026-06-27,Instagram,Influencer Campaign,3,0,0.0,22.69
+191,2026-01-22,YouTube,Product Demo,1,0,0.0,23.03
+191,2026-01-23,Facebook Ads,Lead Generation,2,0,0.0,28.37
+191,2026-01-24,Google Ads,Performance Max,3,0,0.0,30.44
+191,2026-01-25,Facebook Ads,Lead Generation,4,1,425.95,11.16
+192,2026-01-29,Facebook Ads,Lead Generation,1,0,0.0,24.14
+192,2026-01-30,Google Ads,Search Campaign,2,0,0.0,20.85
+192,2026-01-31,YouTube,Product Demo,3,0,0.0,34.61
+192,2026-02-01,YouTube,Product Demo,4,0,0.0,8.96
+192,2026-02-02,Instagram,Influencer Campaign,5,1,469.28,15.96
+193,2026-03-09,Google Ads,Performance Max,1,0,0.0,32.68
+193,2026-03-10,Google Ads,Performance Max,2,1,438.29,20.2
+194,2026-03-21,Email,Newsletter,1,0,0.0,32.63
+194,2026-03-22,Google Ads,Performance Max,2,0,0.0,21.09
+194,2026-03-23,Instagram,Reels Campaign,3,0,0.0,22.59
+194,2026-03-24,Email,Product Promotion,4,0,0.0,14.31
+194,2026-03-25,Facebook Ads,Lead Generation,5,1,562.49,26.9
+195,2026-06-05,Google Ads,Search Campaign,1,0,0.0,24.98
+195,2026-06-06,Instagram,Reels Campaign,2,0,0.0,8.58
+195,2026-06-07,Instagram,Influencer Campaign,3,1,173.38,26.04
+196,2026-01-31,Google Ads,Performance Max,1,0,0.0,5.88
+196,2026-02-01,Google Ads,Search Campaign,2,0,0.0,13.16
+196,2026-02-02,Email,Newsletter,3,0,0.0,12.89
+196,2026-02-03,Facebook Ads,Retargeting,4,0,0.0,19.88
+197,2026-04-05,Instagram,Reels Campaign,1,0,0.0,28.2
+197,2026-04-06,Instagram,Reels Campaign,2,1,370.03,11.85
+198,2026-04-09,Facebook Ads,Lead Generation,1,0,0.0,10.37
+198,2026-04-10,Instagram,Influencer Campaign,2,0,0.0,21.59
+199,2026-03-11,Facebook Ads,Lead Generation,1,0,0.0,22.15
+199,2026-03-12,Instagram,Reels Campaign,2,0,0.0,20.06
+199,2026-03-13,Email,Newsletter,3,0,0.0,10.38
+200,2026-05-22,Google Ads,Performance Max,1,0,0.0,16.07
+200,2026-05-23,Instagram,Influencer Campaign,2,0,0.0,21.91
+200,2026-05-24,Facebook Ads,Lead Generation,3,0,0.0,27.19
+200,2026-05-25,YouTube,Product Demo,4,0,0.0,18.92
+200,2026-05-26,Facebook Ads,Lead Generation,5,0,0.0,34.93
+201,2026-05-19,Google Ads,Search Campaign,1,0,0.0,30.19
+201,2026-05-20,YouTube,Video Awareness,2,0,0.0,33.53
+201,2026-05-21,Google Ads,Performance Max,3,1,294.48,27.77
+202,2026-04-18,Facebook Ads,Lead Generation,1,0,0.0,6.8
+202,2026-04-19,YouTube,Video Awareness,2,0,0.0,26.35
+203,2026-05-14,YouTube,Product Demo,1,0,0.0,31.87
+203,2026-05-15,YouTube,Video Awareness,2,0,0.0,34.24
+204,2026-04-11,Instagram,Influencer Campaign,1,0,0.0,22.03
+204,2026-04-12,Email,Product Promotion,2,1,154.5,24.87
+205,2026-03-25,YouTube,Video Awareness,1,0,0.0,13.16
+205,2026-03-26,YouTube,Video Awareness,2,0,0.0,33.31
+205,2026-03-27,Facebook Ads,Lead Generation,3,0,0.0,28.4
+205,2026-03-28,YouTube,Product Demo,4,1,173.69,9.66
+206,2026-03-20,Instagram,Reels Campaign,1,0,0.0,30.57
+206,2026-03-21,Instagram,Influencer Campaign,2,0,0.0,9.73
+206,2026-03-22,YouTube,Video Awareness,3,0,0.0,29.79
+206,2026-03-23,Facebook Ads,Retargeting,4,0,0.0,11.45
+207,2026-05-12,Google Ads,Search Campaign,1,0,0.0,13.97
+207,2026-05-13,Facebook Ads,Retargeting,2,0,0.0,5.93
+207,2026-05-14,Facebook Ads,Lead Generation,3,1,396.89,30.64
+208,2026-02-05,Instagram,Reels Campaign,1,0,0.0,6.85
+208,2026-02-06,YouTube,Product Demo,2,1,549.49,8.92
+209,2026-01-20,Instagram,Influencer Campaign,1,0,0.0,6.93
+209,2026-01-21,Facebook Ads,Retargeting,2,1,132.43,29.28
+210,2026-02-13,Google Ads,Performance Max,1,0,0.0,17.99
+210,2026-02-14,Instagram,Influencer Campaign,2,0,0.0,19.88
+211,2026-01-09,Google Ads,Performance Max,1,0,0.0,23.51
+211,2026-01-10,Facebook Ads,Retargeting,2,0,0.0,19.97
+211,2026-01-11,Google Ads,Performance Max,3,0,0.0,6.83
+211,2026-01-12,Facebook Ads,Retargeting,4,0,0.0,16.49
+211,2026-01-13,YouTube,Video Awareness,5,0,0.0,10.98
+212,2026-04-02,YouTube,Product Demo,1,0,0.0,28.44
+212,2026-04-03,Email,Product Promotion,2,0,0.0,32.38
+213,2026-03-13,Facebook Ads,Retargeting,1,0,0.0,34.75
+213,2026-03-14,Google Ads,Search Campaign,2,0,0.0,28.01
+213,2026-03-15,Instagram,Reels Campaign,3,0,0.0,34.22
+213,2026-03-16,Google Ads,Search Campaign,4,0,0.0,12.44
+213,2026-03-17,YouTube,Video Awareness,5,1,545.28,13.0
+214,2026-02-14,Instagram,Influencer Campaign,1,0,0.0,22.78
+214,2026-02-15,YouTube,Video Awareness,2,0,0.0,32.42
+214,2026-02-16,Facebook Ads,Lead Generation,3,1,280.46,26.1
+215,2026-05-19,YouTube,Video Awareness,1,0,0.0,19.71
+215,2026-05-20,YouTube,Video Awareness,2,0,0.0,6.69
+215,2026-05-21,YouTube,Product Demo,3,1,352.45,5.6
+216,2026-03-24,YouTube,Video Awareness,1,0,0.0,9.43
+216,2026-03-25,Facebook Ads,Retargeting,2,0,0.0,28.23
+216,2026-03-26,Google Ads,Performance Max,3,1,292.95,33.82
+217,2026-02-10,Facebook Ads,Retargeting,1,0,0.0,18.11
+217,2026-02-11,Facebook Ads,Lead Generation,2,0,0.0,24.48
+218,2026-06-26,Facebook Ads,Lead Generation,1,0,0.0,10.33
+218,2026-06-27,Instagram,Influencer Campaign,2,0,0.0,33.46
+218,2026-06-28,Google Ads,Search Campaign,3,0,0.0,30.52
+218,2026-06-29,Facebook Ads,Lead Generation,4,1,261.38,10.46
+219,2026-01-20,YouTube,Video Awareness,1,0,0.0,34.47
+219,2026-01-21,Google Ads,Performance Max,2,1,628.96,24.09
+220,2026-01-01,Google Ads,Performance Max,1,0,0.0,18.15
+220,2026-01-02,Facebook Ads,Retargeting,2,0,0.0,34.07
+220,2026-01-03,Email,Product Promotion,3,0,0.0,19.79
+220,2026-01-04,Facebook Ads,Retargeting,4,0,0.0,15.54
+220,2026-01-05,Email,Newsletter,5,1,353.31,8.04
+221,2026-01-06,Instagram,Reels Campaign,1,0,0.0,33.55
+221,2026-01-07,Email,Product Promotion,2,0,0.0,15.25
+221,2026-01-08,Google Ads,Search Campaign,3,1,122.75,9.83
+222,2026-06-17,Instagram,Reels Campaign,1,0,0.0,31.69
+222,2026-06-18,Email,Product Promotion,2,0,0.0,6.61
+222,2026-06-19,Instagram,Reels Campaign,3,0,0.0,11.17
+222,2026-06-20,Google Ads,Performance Max,4,1,395.84,17.28
+223,2026-05-06,Facebook Ads,Retargeting,1,0,0.0,15.82
+223,2026-05-07,Google Ads,Performance Max,2,0,0.0,7.63
+223,2026-05-08,Facebook Ads,Lead Generation,3,0,0.0,10.99
+223,2026-05-09,Instagram,Reels Campaign,4,1,443.77,11.21
+224,2026-01-24,YouTube,Product Demo,1,0,0.0,16.63
+224,2026-01-25,Facebook Ads,Retargeting,2,0,0.0,31.56
+224,2026-01-26,Facebook Ads,Lead Generation,3,0,0.0,10.6
+224,2026-01-27,Instagram,Influencer Campaign,4,0,0.0,12.9
+224,2026-01-28,Email,Product Promotion,5,0,0.0,12.9
+225,2026-01-25,Google Ads,Performance Max,1,0,0.0,15.31
+225,2026-01-26,Email,Newsletter,2,1,416.14,34.12
+226,2026-03-02,YouTube,Video Awareness,1,0,0.0,7.37
+226,2026-03-03,Instagram,Reels Campaign,2,0,0.0,20.06
+226,2026-03-04,Instagram,Influencer Campaign,3,0,0.0,8.61
+226,2026-03-05,YouTube,Video Awareness,4,0,0.0,10.19
+226,2026-03-06,Instagram,Reels Campaign,5,0,0.0,34.16
+227,2026-02-21,Google Ads,Performance Max,1,0,0.0,23.82
+227,2026-02-22,Google Ads,Search Campaign,2,0,0.0,14.59
+227,2026-02-23,Email,Product Promotion,3,0,0.0,7.61
+228,2026-06-29,YouTube,Product Demo,1,0,0.0,20.68
+228,2026-06-30,Instagram,Reels Campaign,2,0,0.0,8.38
+228,2026-07-01,YouTube,Video Awareness,3,0,0.0,9.45
+228,2026-07-02,Google Ads,Search Campaign,4,0,0.0,32.75
+229,2026-06-17,YouTube,Video Awareness,1,0,0.0,23.27
+229,2026-06-18,YouTube,Product Demo,2,0,0.0,10.17
+229,2026-06-19,YouTube,Product Demo,3,0,0.0,9.32
+229,2026-06-20,Facebook Ads,Retargeting,4,0,0.0,6.16
+230,2026-04-06,Google Ads,Performance Max,1,0,0.0,29.52
+230,2026-04-07,Instagram,Influencer Campaign,2,0,0.0,14.33
+230,2026-04-08,Facebook Ads,Lead Generation,3,1,470.37,30.75
+231,2026-03-24,Facebook Ads,Lead Generation,1,0,0.0,17.5
+231,2026-03-25,Email,Newsletter,2,0,0.0,10.64
+231,2026-03-26,Email,Product Promotion,3,1,312.09,32.4
+232,2026-05-10,YouTube,Video Awareness,1,0,0.0,28.42
+232,2026-05-11,Instagram,Reels Campaign,2,0,0.0,10.21
+232,2026-05-12,Google Ads,Search Campaign,3,0,0.0,30.11
+232,2026-05-13,Facebook Ads,Lead Generation,4,0,0.0,5.99
+233,2026-06-12,Email,Newsletter,1,0,0.0,25.44
+233,2026-06-13,Facebook Ads,Retargeting,2,0,0.0,16.17
+233,2026-06-14,YouTube,Product Demo,3,0,0.0,10.33
+233,2026-06-15,Instagram,Influencer Campaign,4,0,0.0,22.61
+234,2026-03-14,Google Ads,Search Campaign,1,0,0.0,6.49
+234,2026-03-15,YouTube,Video Awareness,2,0,0.0,30.71
+234,2026-03-16,Email,Product Promotion,3,0,0.0,25.33
+234,2026-03-17,Email,Newsletter,4,1,372.57,24.55
+235,2026-03-20,YouTube,Product Demo,1,0,0.0,26.28
+235,2026-03-21,Email,Product Promotion,2,0,0.0,17.71
+235,2026-03-22,Email,Product Promotion,3,0,0.0,30.55
+235,2026-03-23,Google Ads,Performance Max,4,0,0.0,12.56
+235,2026-03-24,Facebook Ads,Retargeting,5,0,0.0,14.06
+236,2026-04-06,Google Ads,Performance Max,1,0,0.0,22.81
+236,2026-04-07,YouTube,Video Awareness,2,0,0.0,13.95
+237,2026-06-16,Google Ads,Search Campaign,1,0,0.0,9.5
+237,2026-06-17,YouTube,Product Demo,2,0,0.0,31.99
+237,2026-06-18,Email,Newsletter,3,0,0.0,24.82
+237,2026-06-19,YouTube,Product Demo,4,0,0.0,26.64
+237,2026-06-20,Facebook Ads,Retargeting,5,1,227.87,34.92
+238,2026-02-26,Facebook Ads,Retargeting,1,0,0.0,24.15
+238,2026-02-27,Google Ads,Performance Max,2,0,0.0,32.2
+238,2026-02-28,Email,Newsletter,3,0,0.0,20.22
+238,2026-03-01,Instagram,Reels Campaign,4,0,0.0,30.22
+238,2026-03-02,Google Ads,Performance Max,5,0,0.0,13.81
+239,2026-02-16,Email,Newsletter,1,0,0.0,31.99
+239,2026-02-17,Email,Newsletter,2,0,0.0,11.67
+239,2026-02-18,Instagram,Influencer Campaign,3,0,0.0,27.33
+240,2026-05-01,Email,Newsletter,1,0,0.0,24.03
+240,2026-05-02,Facebook Ads,Lead Generation,2,0,0.0,19.17
+240,2026-05-03,Facebook Ads,Retargeting,3,0,0.0,20.01
+240,2026-05-04,Facebook Ads,Retargeting,4,0,0.0,20.9
+240,2026-05-05,YouTube,Video Awareness,5,1,566.92,6.62
+241,2026-04-28,Facebook Ads,Lead Generation,1,0,0.0,30.87
+241,2026-04-29,YouTube,Product Demo,2,0,0.0,28.37
+241,2026-04-30,YouTube,Product Demo,3,1,642.39,14.98
+242,2026-02-13,Google Ads,Search Campaign,1,0,0.0,9.75
+242,2026-02-14,Facebook Ads,Retargeting,2,0,0.0,8.88
+243,2026-04-06,Instagram,Reels Campaign,1,0,0.0,31.76
+243,2026-04-07,YouTube,Video Awareness,2,0,0.0,5.54
+243,2026-04-08,Facebook Ads,Lead Generation,3,0,0.0,23.8
+243,2026-04-09,Google Ads,Performance Max,4,0,0.0,11.79
+243,2026-04-10,Google Ads,Search Campaign,5,0,0.0,14.36
+244,2026-04-27,Instagram,Influencer Campaign,1,0,0.0,22.89
+244,2026-04-28,Facebook Ads,Lead Generation,2,0,0.0,18.01
+244,2026-04-29,Google Ads,Performance Max,3,0,0.0,15.28
+244,2026-04-30,Google Ads,Search Campaign,4,0,0.0,15.78
+244,2026-05-01,YouTube,Product Demo,5,0,0.0,9.95
+245,2026-02-03,Facebook Ads,Lead Generation,1,0,0.0,5.66
+245,2026-02-04,Email,Newsletter,2,1,485.33,8.69
+246,2026-06-19,YouTube,Video Awareness,1,0,0.0,30.08
+246,2026-06-20,Facebook Ads,Retargeting,2,0,0.0,25.69
+246,2026-06-21,Instagram,Reels Campaign,3,0,0.0,18.33
+246,2026-06-22,Google Ads,Performance Max,4,0,0.0,21.42
+246,2026-06-23,YouTube,Video Awareness,5,1,197.13,26.06
+247,2026-06-29,Instagram,Reels Campaign,1,0,0.0,29.92
+247,2026-06-30,Google Ads,Search Campaign,2,0,0.0,20.35
+247,2026-07-01,Instagram,Reels Campaign,3,0,0.0,13.48
+247,2026-07-02,Email,Product Promotion,4,1,427.13,19.93
+248,2026-05-21,Facebook Ads,Retargeting,1,0,0.0,11.23
+248,2026-05-22,Instagram,Reels Campaign,2,0,0.0,14.92
+248,2026-05-23,Google Ads,Search Campaign,3,0,0.0,5.38
+249,2026-02-08,YouTube,Video Awareness,1,0,0.0,28.39
+249,2026-02-09,Email,Newsletter,2,0,0.0,26.71
+250,2026-01-13,Email,Newsletter,1,0,0.0,10.24
+250,2026-01-14,Instagram,Influencer Campaign,2,0,0.0,30.57
+250,2026-01-15,YouTube,Product Demo,3,0,0.0,29.05
+250,2026-01-16,Facebook Ads,Lead Generation,4,1,146.06,17.78
+251,2026-02-13,YouTube,Product Demo,1,0,0.0,31.84
+251,2026-02-14,Email,Product Promotion,2,1,132.98,31.35
+252,2026-04-09,Google Ads,Performance Max,1,0,0.0,19.35
+252,2026-04-10,Instagram,Reels Campaign,2,0,0.0,24.47
+252,2026-04-11,Instagram,Reels Campaign,3,0,0.0,8.39
+253,2026-05-26,Google Ads,Performance Max,1,0,0.0,10.44
+253,2026-05-27,YouTube,Video Awareness,2,0,0.0,28.37
+253,2026-05-28,Instagram,Reels Campaign,3,0,0.0,30.88
+254,2026-03-22,YouTube,Video Awareness,1,0,0.0,31.05
+254,2026-03-23,Google Ads,Performance Max,2,0,0.0,34.34
+254,2026-03-24,Instagram,Reels Campaign,3,0,0.0,20.57
+254,2026-03-25,Google Ads,Search Campaign,4,0,0.0,17.99
+254,2026-03-26,Facebook Ads,Retargeting,5,1,458.32,19.46
+255,2026-01-14,YouTube,Product Demo,1,0,0.0,33.03
+255,2026-01-15,Instagram,Reels Campaign,2,0,0.0,30.56
+255,2026-01-16,YouTube,Video Awareness,3,1,360.24,7.25
+256,2026-04-14,YouTube,Product Demo,1,0,0.0,7.36
+256,2026-04-15,Google Ads,Performance Max,2,0,0.0,29.04
+256,2026-04-16,Facebook Ads,Retargeting,3,0,0.0,7.64
+256,2026-04-17,Email,Newsletter,4,0,0.0,18.41
+257,2026-01-24,Email,Product Promotion,1,0,0.0,33.9
+257,2026-01-25,Google Ads,Search Campaign,2,0,0.0,31.7
+257,2026-01-26,Instagram,Influencer Campaign,3,0,0.0,24.64
+257,2026-01-27,Google Ads,Performance Max,4,0,0.0,33.51
+257,2026-01-28,Instagram,Reels Campaign,5,0,0.0,29.76
+258,2026-04-26,Facebook Ads,Lead Generation,1,0,0.0,27.78
+258,2026-04-27,Email,Product Promotion,2,0,0.0,5.07
+258,2026-04-28,Instagram,Influencer Campaign,3,0,0.0,29.9
+258,2026-04-29,Email,Product Promotion,4,0,0.0,21.43
+258,2026-04-30,Facebook Ads,Lead Generation,5,1,106.09,26.06
+259,2026-02-18,Google Ads,Search Campaign,1,0,0.0,30.57
+259,2026-02-19,Email,Newsletter,2,0,0.0,18.71
+259,2026-02-20,Email,Newsletter,3,0,0.0,26.5
+259,2026-02-21,Google Ads,Search Campaign,4,0,0.0,27.71
+259,2026-02-22,Email,Newsletter,5,1,557.36,32.8
+260,2026-01-13,Instagram,Influencer Campaign,1,0,0.0,17.98
+260,2026-01-14,Instagram,Reels Campaign,2,0,0.0,32.73
+260,2026-01-15,Instagram,Reels Campaign,3,0,0.0,25.75
+260,2026-01-16,YouTube,Video Awareness,4,0,0.0,26.91
+260,2026-01-17,Google Ads,Performance Max,5,0,0.0,8.11
+261,2026-03-29,Instagram,Reels Campaign,1,0,0.0,18.59
+261,2026-03-30,Email,Product Promotion,2,0,0.0,9.15
+261,2026-03-31,Email,Product Promotion,3,0,0.0,30.29
+261,2026-04-01,Facebook Ads,Lead Generation,4,0,0.0,26.36
+261,2026-04-02,Facebook Ads,Retargeting,5,0,0.0,11.03
+262,2026-02-15,YouTube,Product Demo,1,0,0.0,25.83
+262,2026-02-16,Google Ads,Performance Max,2,0,0.0,26.31
+262,2026-02-17,Email,Product Promotion,3,0,0.0,21.87
+262,2026-02-18,YouTube,Product Demo,4,0,0.0,25.23
+263,2026-02-21,YouTube,Product Demo,1,0,0.0,28.57
+263,2026-02-22,Instagram,Reels Campaign,2,0,0.0,25.5
+263,2026-02-23,Google Ads,Performance Max,3,0,0.0,30.18
+263,2026-02-24,Google Ads,Search Campaign,4,0,0.0,11.12
+263,2026-02-25,Email,Newsletter,5,1,337.98,15.76
+264,2026-04-08,Facebook Ads,Retargeting,1,0,0.0,33.7
+264,2026-04-09,Email,Newsletter,2,0,0.0,33.97
+264,2026-04-10,Email,Product Promotion,3,0,0.0,5.39
+264,2026-04-11,Facebook Ads,Retargeting,4,0,0.0,11.09
+264,2026-04-12,Email,Product Promotion,5,0,0.0,29.9
+265,2026-02-15,Email,Newsletter,1,0,0.0,7.23
+265,2026-02-16,YouTube,Video Awareness,2,0,0.0,27.05
+265,2026-02-17,Facebook Ads,Retargeting,3,0,0.0,16.32
+266,2026-03-26,Instagram,Reels Campaign,1,0,0.0,33.12
+266,2026-03-27,Google Ads,Performance Max,2,0,0.0,9.61
+266,2026-03-28,Instagram,Influencer Campaign,3,0,0.0,22.91
+266,2026-03-29,Facebook Ads,Retargeting,4,0,0.0,19.72
+267,2026-02-26,Email,Newsletter,1,0,0.0,20.62
+267,2026-02-27,Facebook Ads,Retargeting,2,0,0.0,17.48
+268,2026-06-19,Facebook Ads,Lead Generation,1,0,0.0,15.82
+268,2026-06-20,YouTube,Product Demo,2,1,432.42,33.51
+269,2026-03-03,Google Ads,Search Campaign,1,0,0.0,23.41
+269,2026-03-04,Facebook Ads,Retargeting,2,0,0.0,33.77
+270,2026-05-13,YouTube,Product Demo,1,0,0.0,16.25
+270,2026-05-14,YouTube,Product Demo,2,0,0.0,19.6
+270,2026-05-15,Facebook Ads,Lead Generation,3,0,0.0,31.95
+270,2026-05-16,Instagram,Reels Campaign,4,0,0.0,14.61
+270,2026-05-17,Facebook Ads,Lead Generation,5,0,0.0,33.45
+271,2026-06-11,Email,Product Promotion,1,0,0.0,30.95
+271,2026-06-12,Facebook Ads,Lead Generation,2,0,0.0,30.07
+272,2026-03-26,Email,Newsletter,1,0,0.0,7.2
+272,2026-03-27,YouTube,Video Awareness,2,0,0.0,28.83
+272,2026-03-28,Email,Newsletter,3,0,0.0,22.25
+272,2026-03-29,Google Ads,Performance Max,4,0,0.0,32.33
+272,2026-03-30,Instagram,Influencer Campaign,5,1,439.22,16.64
+273,2026-06-08,Google Ads,Search Campaign,1,0,0.0,27.38
+273,2026-06-09,Email,Newsletter,2,0,0.0,26.03
+273,2026-06-10,Instagram,Reels Campaign,3,0,0.0,15.73
+273,2026-06-11,Email,Newsletter,4,1,470.95,13.7
+274,2026-05-02,Email,Product Promotion,1,0,0.0,11.6
+274,2026-05-03,Instagram,Influencer Campaign,2,0,0.0,28.9
+274,2026-05-04,Facebook Ads,Lead Generation,3,0,0.0,33.8
+274,2026-05-05,Email,Product Promotion,4,1,585.58,13.94
+275,2026-02-01,Instagram,Influencer Campaign,1,0,0.0,22.18
+275,2026-02-02,Instagram,Influencer Campaign,2,1,619.78,21.11
+276,2026-04-16,Email,Newsletter,1,0,0.0,30.54
+276,2026-04-17,YouTube,Video Awareness,2,0,0.0,9.83
+276,2026-04-18,Facebook Ads,Retargeting,3,0,0.0,23.51
+277,2026-01-14,Google Ads,Performance Max,1,0,0.0,32.97
+277,2026-01-15,Email,Newsletter,2,0,0.0,24.34
+277,2026-01-16,Instagram,Reels Campaign,3,0,0.0,13.72
+278,2026-02-02,Google Ads,Performance Max,1,0,0.0,12.04
+278,2026-02-03,Email,Newsletter,2,0,0.0,23.59
+278,2026-02-04,Instagram,Influencer Campaign,3,0,0.0,14.53
+278,2026-02-05,Facebook Ads,Retargeting,4,0,0.0,14.85
+279,2026-04-20,Instagram,Reels Campaign,1,0,0.0,14.4
+279,2026-04-21,Facebook Ads,Retargeting,2,0,0.0,26.37
+279,2026-04-22,Facebook Ads,Retargeting,3,1,284.91,13.3
+280,2026-06-05,Instagram,Reels Campaign,1,0,0.0,13.42
+280,2026-06-06,Facebook Ads,Lead Generation,2,0,0.0,31.74
+280,2026-06-07,Facebook Ads,Lead Generation,3,0,0.0,12.9
+280,2026-06-08,Instagram,Reels Campaign,4,0,0.0,26.82
+280,2026-06-09,Google Ads,Performance Max,5,1,440.03,30.49
+281,2026-05-19,YouTube,Product Demo,1,0,0.0,28.26
+281,2026-05-20,Instagram,Influencer Campaign,2,0,0.0,16.77
+281,2026-05-21,Instagram,Reels Campaign,3,0,0.0,9.02
+282,2026-06-25,Facebook Ads,Retargeting,1,0,0.0,20.42
+282,2026-06-26,Google Ads,Search Campaign,2,0,0.0,9.78
+282,2026-06-27,Facebook Ads,Retargeting,3,0,0.0,27.08
+282,2026-06-28,YouTube,Video Awareness,4,0,0.0,33.18
+282,2026-06-29,YouTube,Video Awareness,5,1,357.96,11.56
+283,2026-04-03,Facebook Ads,Lead Generation,1,0,0.0,32.54
+283,2026-04-04,Google Ads,Performance Max,2,0,0.0,6.2
+283,2026-04-05,Facebook Ads,Retargeting,3,0,0.0,8.1
+283,2026-04-06,YouTube,Product Demo,4,0,0.0,30.05
+284,2026-01-20,Facebook Ads,Lead Generation,1,0,0.0,16.29
+284,2026-01-21,Facebook Ads,Retargeting,2,0,0.0,20.49
+284,2026-01-22,Instagram,Influencer Campaign,3,0,0.0,29.52
+285,2026-02-28,Email,Newsletter,1,0,0.0,24.3
+285,2026-03-01,YouTube,Video Awareness,2,0,0.0,9.51
+285,2026-03-02,Google Ads,Search Campaign,3,0,0.0,15.87
+285,2026-03-03,YouTube,Product Demo,4,0,0.0,24.83
+285,2026-03-04,Instagram,Influencer Campaign,5,1,490.55,29.34
+286,2026-02-02,Instagram,Reels Campaign,1,0,0.0,9.83
+286,2026-02-03,Instagram,Reels Campaign,2,0,0.0,31.72
+286,2026-02-04,Email,Product Promotion,3,0,0.0,6.68
+286,2026-02-05,Instagram,Influencer Campaign,4,0,0.0,32.67
+286,2026-02-06,Facebook Ads,Lead Generation,5,0,0.0,22.98
+287,2026-05-04,YouTube,Video Awareness,1,0,0.0,29.91
+287,2026-05-05,Facebook Ads,Lead Generation,2,0,0.0,28.84
+287,2026-05-06,Email,Product Promotion,3,0,0.0,23.7
+287,2026-05-07,Instagram,Influencer Campaign,4,1,470.79,10.03
+288,2026-01-28,Facebook Ads,Retargeting,1,0,0.0,20.68
+288,2026-01-29,Facebook Ads,Lead Generation,2,1,425.14,29.8
+289,2026-01-24,YouTube,Video Awareness,1,0,0.0,8.91
+289,2026-01-25,Instagram,Influencer Campaign,2,0,0.0,31.91
+289,2026-01-26,YouTube,Product Demo,3,0,0.0,20.66
+289,2026-01-27,Instagram,Influencer Campaign,4,0,0.0,31.24
+289,2026-01-28,Email,Product Promotion,5,0,0.0,11.88
+290,2026-04-19,Facebook Ads,Lead Generation,1,0,0.0,19.31
+290,2026-04-20,YouTube,Video Awareness,2,0,0.0,32.3
+290,2026-04-21,YouTube,Product Demo,3,0,0.0,13.5
+290,2026-04-22,YouTube,Video Awareness,4,0,0.0,12.73
+290,2026-04-23,Instagram,Reels Campaign,5,1,529.97,26.27
+291,2026-03-22,Facebook Ads,Retargeting,1,0,0.0,8.2
+291,2026-03-23,Facebook Ads,Retargeting,2,0,0.0,24.55
+292,2026-06-24,YouTube,Product Demo,1,0,0.0,11.11
+292,2026-06-25,Instagram,Influencer Campaign,2,0,0.0,10.36
+292,2026-06-26,Facebook Ads,Retargeting,3,0,0.0,12.61
+292,2026-06-27,Facebook Ads,Retargeting,4,0,0.0,22.33
+293,2026-04-25,YouTube,Video Awareness,1,0,0.0,33.48
+293,2026-04-26,Email,Product Promotion,2,0,0.0,11.43
+293,2026-04-27,Email,Newsletter,3,0,0.0,28.58
+294,2026-02-07,Facebook Ads,Lead Generation,1,0,0.0,23.01
+294,2026-02-08,Email,Newsletter,2,0,0.0,6.92
+294,2026-02-09,YouTube,Video Awareness,3,0,0.0,16.13
+295,2026-01-15,YouTube,Product Demo,1,0,0.0,29.61
+295,2026-01-16,Instagram,Reels Campaign,2,0,0.0,18.17
+295,2026-01-17,Email,Product Promotion,3,0,0.0,30.52
+295,2026-01-18,Facebook Ads,Lead Generation,4,0,0.0,10.84
+295,2026-01-19,YouTube,Video Awareness,5,0,0.0,23.46
+296,2026-04-13,Facebook Ads,Lead Generation,1,0,0.0,16.85
+296,2026-04-14,Google Ads,Search Campaign,2,0,0.0,20.53
+296,2026-04-15,Google Ads,Performance Max,3,0,0.0,32.58
+296,2026-04-16,YouTube,Product Demo,4,1,398.69,26.78
+297,2026-04-14,YouTube,Product Demo,1,0,0.0,12.83
+297,2026-04-15,Facebook Ads,Lead Generation,2,0,0.0,20.19
+297,2026-04-16,Email,Product Promotion,3,0,0.0,20.1
+297,2026-04-17,Google Ads,Performance Max,4,0,0.0,33.41
+298,2026-03-28,Email,Product Promotion,1,0,0.0,18.77
+298,2026-03-29,YouTube,Video Awareness,2,0,0.0,31.9
+298,2026-03-30,Instagram,Influencer Campaign,3,0,0.0,19.46
+298,2026-03-31,Email,Newsletter,4,0,0.0,7.03
+299,2026-05-18,YouTube,Video Awareness,1,0,0.0,29.97
+299,2026-05-19,Instagram,Influencer Campaign,2,0,0.0,13.62
+299,2026-05-20,Facebook Ads,Lead Generation,3,1,548.01,25.21
+300,2026-03-10,Instagram,Reels Campaign,1,0,0.0,27.38
+300,2026-03-11,Facebook Ads,Lead Generation,2,0,0.0,19.97
+300,2026-03-12,YouTube,Product Demo,3,1,217.97,12.05
+301,2026-04-02,Facebook Ads,Lead Generation,1,0,0.0,8.2
+301,2026-04-03,YouTube,Product Demo,2,0,0.0,25.27
+301,2026-04-04,YouTube,Video Awareness,3,1,515.62,23.41
+302,2026-03-12,Facebook Ads,Retargeting,1,0,0.0,34.53
+302,2026-03-13,Facebook Ads,Lead Generation,2,0,0.0,16.94
+302,2026-03-14,YouTube,Product Demo,3,0,0.0,6.62
+302,2026-03-15,YouTube,Video Awareness,4,0,0.0,19.35
+302,2026-03-16,Instagram,Influencer Campaign,5,0,0.0,20.07
+303,2026-03-22,Instagram,Reels Campaign,1,0,0.0,5.35
+303,2026-03-23,Google Ads,Search Campaign,2,0,0.0,16.38
+303,2026-03-24,Instagram,Influencer Campaign,3,0,0.0,14.76
+304,2026-06-06,Instagram,Influencer Campaign,1,0,0.0,10.52
+304,2026-06-07,Facebook Ads,Retargeting,2,0,0.0,11.32
+304,2026-06-08,Instagram,Influencer Campaign,3,1,308.34,15.95
+305,2026-01-26,Instagram,Influencer Campaign,1,0,0.0,29.12
+305,2026-01-27,YouTube,Video Awareness,2,0,0.0,30.69
+305,2026-01-28,Email,Newsletter,3,0,0.0,9.38
+306,2026-05-13,YouTube,Product Demo,1,0,0.0,14.47
+306,2026-05-14,Google Ads,Search Campaign,2,0,0.0,14.0
+306,2026-05-15,Instagram,Reels Campaign,3,0,0.0,16.95
+306,2026-05-16,YouTube,Product Demo,4,0,0.0,6.8
+306,2026-05-17,YouTube,Video Awareness,5,0,0.0,19.3
+307,2026-03-30,Email,Newsletter,1,0,0.0,8.64
+307,2026-03-31,Facebook Ads,Lead Generation,2,0,0.0,22.31
+307,2026-04-01,Facebook Ads,Retargeting,3,0,0.0,34.38
+307,2026-04-02,Instagram,Influencer Campaign,4,0,0.0,15.65
+307,2026-04-03,YouTube,Video Awareness,5,1,334.75,28.24
+308,2026-03-28,Email,Product Promotion,1,0,0.0,23.37
+308,2026-03-29,Instagram,Reels Campaign,2,0,0.0,30.47
+308,2026-03-30,YouTube,Product Demo,3,0,0.0,7.37
+308,2026-03-31,YouTube,Product Demo,4,0,0.0,11.85
+308,2026-04-01,Email,Product Promotion,5,0,0.0,24.59
+309,2026-04-26,Facebook Ads,Lead Generation,1,0,0.0,10.52
+309,2026-04-27,Instagram,Reels Campaign,2,0,0.0,8.75
+309,2026-04-28,YouTube,Video Awareness,3,0,0.0,24.86
+309,2026-04-29,Facebook Ads,Retargeting,4,0,0.0,11.32
+309,2026-04-30,Instagram,Reels Campaign,5,0,0.0,8.09
+310,2026-03-09,Instagram,Influencer Campaign,1,0,0.0,7.53
+310,2026-03-10,Google Ads,Search Campaign,2,0,0.0,14.28
+310,2026-03-11,Facebook Ads,Retargeting,3,0,0.0,27.13
+310,2026-03-12,Email,Newsletter,4,0,0.0,23.79
+310,2026-03-13,Google Ads,Search Campaign,5,0,0.0,20.8
+311,2026-03-25,Google Ads,Performance Max,1,0,0.0,19.02
+311,2026-03-26,Facebook Ads,Lead Generation,2,0,0.0,21.46
+312,2026-05-25,Instagram,Influencer Campaign,1,0,0.0,24.19
+312,2026-05-26,Instagram,Influencer Campaign,2,0,0.0,32.27
+312,2026-05-27,Email,Newsletter,3,0,0.0,21.19
+313,2026-02-04,Facebook Ads,Lead Generation,1,0,0.0,19.08
+313,2026-02-05,Instagram,Influencer Campaign,2,0,0.0,25.63
+313,2026-02-06,Google Ads,Performance Max,3,0,0.0,33.41
+313,2026-02-07,Google Ads,Performance Max,4,0,0.0,13.99
+313,2026-02-08,Instagram,Reels Campaign,5,1,420.29,28.94
+314,2026-06-15,Google Ads,Performance Max,1,0,0.0,16.35
+314,2026-06-16,YouTube,Video Awareness,2,0,0.0,7.38
+314,2026-06-17,Instagram,Influencer Campaign,3,0,0.0,20.5
+314,2026-06-18,Facebook Ads,Retargeting,4,0,0.0,13.54
+315,2026-04-26,Google Ads,Search Campaign,1,0,0.0,23.68
+315,2026-04-27,Google Ads,Search Campaign,2,0,0.0,14.62
+315,2026-04-28,Google Ads,Search Campaign,3,0,0.0,6.49
+315,2026-04-29,Google Ads,Search Campaign,4,0,0.0,10.58
+315,2026-04-30,Instagram,Influencer Campaign,5,1,151.27,13.46
+316,2026-05-07,Facebook Ads,Retargeting,1,0,0.0,17.61
+316,2026-05-08,Google Ads,Search Campaign,2,1,344.3,34.94
+317,2026-04-11,Google Ads,Search Campaign,1,0,0.0,19.1
+317,2026-04-12,Email,Product Promotion,2,0,0.0,31.87
+317,2026-04-13,Google Ads,Search Campaign,3,0,0.0,29.52
+317,2026-04-14,Facebook Ads,Lead Generation,4,1,517.84,8.66
+318,2026-01-25,Email,Product Promotion,1,0,0.0,34.46
+318,2026-01-26,Instagram,Influencer Campaign,2,0,0.0,16.67
+318,2026-01-27,Email,Newsletter,3,0,0.0,33.09
+318,2026-01-28,Google Ads,Search Campaign,4,0,0.0,23.87
+318,2026-01-29,Instagram,Reels Campaign,5,0,0.0,27.34
+319,2026-06-20,Instagram,Influencer Campaign,1,0,0.0,8.39
+319,2026-06-21,Facebook Ads,Lead Generation,2,0,0.0,14.74
+319,2026-06-22,Facebook Ads,Lead Generation,3,0,0.0,28.83
+319,2026-06-23,Google Ads,Search Campaign,4,1,218.56,16.87
+320,2026-06-25,Email,Newsletter,1,0,0.0,32.93
+320,2026-06-26,Google Ads,Search Campaign,2,0,0.0,6.79
+320,2026-06-27,Email,Newsletter,3,0,0.0,26.04
+320,2026-06-28,Facebook Ads,Lead Generation,4,0,0.0,8.77
+320,2026-06-29,Instagram,Influencer Campaign,5,0,0.0,14.5
+321,2026-01-11,Email,Product Promotion,1,0,0.0,18.13
+321,2026-01-12,Google Ads,Performance Max,2,0,0.0,21.28
+321,2026-01-13,Facebook Ads,Lead Generation,3,0,0.0,10.69
+321,2026-01-14,Email,Product Promotion,4,0,0.0,21.31
+321,2026-01-15,Facebook Ads,Retargeting,5,0,0.0,26.97
+322,2026-03-09,Google Ads,Performance Max,1,0,0.0,18.62
+322,2026-03-10,Google Ads,Search Campaign,2,0,0.0,27.01
+322,2026-03-11,Facebook Ads,Retargeting,3,0,0.0,23.59
+323,2026-04-10,Facebook Ads,Lead Generation,1,0,0.0,25.5
+323,2026-04-11,Google Ads,Performance Max,2,0,0.0,23.39
+323,2026-04-12,YouTube,Video Awareness,3,1,263.55,17.29
+324,2026-02-15,Google Ads,Performance Max,1,0,0.0,11.06
+324,2026-02-16,YouTube,Video Awareness,2,0,0.0,10.75
+325,2026-06-05,Email,Newsletter,1,0,0.0,5.39
+325,2026-06-06,Instagram,Reels Campaign,2,0,0.0,24.67
+325,2026-06-07,Email,Newsletter,3,0,0.0,19.04
+325,2026-06-08,Facebook Ads,Retargeting,4,0,0.0,15.83
+325,2026-06-09,Facebook Ads,Lead Generation,5,0,0.0,29.66
+326,2026-02-25,Instagram,Reels Campaign,1,0,0.0,7.91
+326,2026-02-26,Email,Newsletter,2,0,0.0,20.95
+326,2026-02-27,YouTube,Video Awareness,3,0,0.0,10.79
+326,2026-02-28,Google Ads,Search Campaign,4,0,0.0,22.1
+327,2026-04-20,Email,Newsletter,1,0,0.0,10.0
+327,2026-04-21,Email,Product Promotion,2,0,0.0,21.5
+327,2026-04-22,Instagram,Influencer Campaign,3,0,0.0,24.73
+327,2026-04-23,Email,Product Promotion,4,0,0.0,33.01
+327,2026-04-24,Email,Product Promotion,5,0,0.0,21.5
+328,2026-03-03,Instagram,Influencer Campaign,1,0,0.0,11.42
+328,2026-03-04,Email,Product Promotion,2,0,0.0,15.8
+328,2026-03-05,YouTube,Product Demo,3,0,0.0,18.42
+328,2026-03-06,Facebook Ads,Lead Generation,4,0,0.0,5.01
+329,2026-03-18,Instagram,Influencer Campaign,1,0,0.0,11.44
+329,2026-03-19,Instagram,Influencer Campaign,2,0,0.0,5.65
+329,2026-03-20,YouTube,Video Awareness,3,0,0.0,32.57
+329,2026-03-21,Facebook Ads,Retargeting,4,0,0.0,7.83
+330,2026-03-07,Google Ads,Performance Max,1,0,0.0,7.76
+330,2026-03-08,Facebook Ads,Lead Generation,2,0,0.0,22.07
+330,2026-03-09,YouTube,Product Demo,3,0,0.0,27.03
+330,2026-03-10,Facebook Ads,Lead Generation,4,0,0.0,28.79
+331,2026-03-18,YouTube,Product Demo,1,0,0.0,29.25
+331,2026-03-19,Email,Newsletter,2,0,0.0,7.35
+331,2026-03-20,Instagram,Influencer Campaign,3,0,0.0,32.66
+331,2026-03-21,YouTube,Product Demo,4,0,0.0,15.44
+331,2026-03-22,Instagram,Reels Campaign,5,1,574.66,17.5
+332,2026-01-14,Email,Newsletter,1,0,0.0,6.24
+332,2026-01-15,Email,Newsletter,2,1,477.73,14.8
+333,2026-04-25,Email,Newsletter,1,0,0.0,22.26
+333,2026-04-26,YouTube,Product Demo,2,0,0.0,11.66
+334,2026-03-09,Google Ads,Search Campaign,1,0,0.0,20.05
+334,2026-03-10,Facebook Ads,Retargeting,2,0,0.0,27.86
+334,2026-03-11,Instagram,Influencer Campaign,3,0,0.0,21.78
+334,2026-03-12,Email,Newsletter,4,0,0.0,16.86
+334,2026-03-13,Instagram,Reels Campaign,5,1,648.33,21.84
+335,2026-05-28,Google Ads,Performance Max,1,0,0.0,25.15
+335,2026-05-29,Email,Newsletter,2,0,0.0,15.96
+335,2026-05-30,Facebook Ads,Lead Generation,3,1,418.51,14.62
+336,2026-06-09,Google Ads,Search Campaign,1,0,0.0,6.35
+336,2026-06-10,Facebook Ads,Retargeting,2,0,0.0,10.99
+336,2026-06-11,YouTube,Video Awareness,3,0,0.0,9.68
+336,2026-06-12,YouTube,Video Awareness,4,1,111.09,8.37
+337,2026-01-06,Google Ads,Search Campaign,1,0,0.0,27.2
+337,2026-01-07,Email,Product Promotion,2,0,0.0,11.11
+337,2026-01-08,Google Ads,Search Campaign,3,0,0.0,21.46
+337,2026-01-09,Instagram,Influencer Campaign,4,1,460.91,25.85
+338,2026-02-21,Facebook Ads,Lead Generation,1,0,0.0,23.54
+338,2026-02-22,Google Ads,Search Campaign,2,0,0.0,18.95
+339,2026-06-18,Facebook Ads,Retargeting,1,0,0.0,8.24
+339,2026-06-19,Facebook Ads,Lead Generation,2,1,450.16,31.02
+340,2026-01-23,Instagram,Influencer Campaign,1,0,0.0,20.02
+340,2026-01-24,Email,Newsletter,2,0,0.0,21.82
+340,2026-01-25,YouTube,Product Demo,3,0,0.0,6.19
+340,2026-01-26,Instagram,Influencer Campaign,4,0,0.0,15.01
+340,2026-01-27,Instagram,Influencer Campaign,5,1,90.47,27.33
+341,2026-01-16,Email,Newsletter,1,0,0.0,31.36
+341,2026-01-17,Facebook Ads,Retargeting,2,0,0.0,33.32
+341,2026-01-18,YouTube,Product Demo,3,0,0.0,11.77
+341,2026-01-19,Instagram,Reels Campaign,4,0,0.0,31.92
+342,2026-06-23,Email,Newsletter,1,0,0.0,23.77
+342,2026-06-24,Instagram,Reels Campaign,2,0,0.0,17.52
+343,2026-02-05,YouTube,Video Awareness,1,0,0.0,25.52
+343,2026-02-06,YouTube,Product Demo,2,0,0.0,30.88
+343,2026-02-07,Facebook Ads,Lead Generation,3,0,0.0,25.66
+343,2026-02-08,Instagram,Reels Campaign,4,0,0.0,17.9
+343,2026-02-09,Facebook Ads,Lead Generation,5,0,0.0,24.69
+344,2026-02-07,Google Ads,Performance Max,1,0,0.0,27.96
+344,2026-02-08,Instagram,Influencer Campaign,2,0,0.0,33.84
+344,2026-02-09,Email,Product Promotion,3,0,0.0,18.29
+344,2026-02-10,Google Ads,Search Campaign,4,0,0.0,9.56
+345,2026-06-06,Google Ads,Search Campaign,1,0,0.0,23.17
+345,2026-06-07,Google Ads,Search Campaign,2,0,0.0,22.89
+346,2026-05-03,Facebook Ads,Retargeting,1,0,0.0,30.38
+346,2026-05-04,Email,Product Promotion,2,1,293.16,26.36
+347,2026-03-11,Instagram,Reels Campaign,1,0,0.0,11.68
+347,2026-03-12,Google Ads,Search Campaign,2,0,0.0,27.73
+347,2026-03-13,Facebook Ads,Retargeting,3,0,0.0,10.31
+347,2026-03-14,Instagram,Influencer Campaign,4,0,0.0,31.01
+347,2026-03-15,YouTube,Product Demo,5,0,0.0,25.64
+348,2026-04-08,Instagram,Reels Campaign,1,0,0.0,16.82
+348,2026-04-09,Email,Product Promotion,2,0,0.0,20.62
+348,2026-04-10,Email,Newsletter,3,0,0.0,18.71
+349,2026-05-23,Instagram,Reels Campaign,1,0,0.0,27.95
+349,2026-05-24,Facebook Ads,Retargeting,2,0,0.0,10.7
+349,2026-05-25,Email,Product Promotion,3,0,0.0,16.94
+350,2026-05-13,Instagram,Influencer Campaign,1,0,0.0,18.91
+350,2026-05-14,Instagram,Reels Campaign,2,0,0.0,7.71
+350,2026-05-15,Email,Newsletter,3,0,0.0,10.39
+350,2026-05-16,Google Ads,Performance Max,4,0,0.0,16.79
+351,2026-01-24,Google Ads,Search Campaign,1,0,0.0,25.75
+351,2026-01-25,Instagram,Reels Campaign,2,0,0.0,26.55
+351,2026-01-26,YouTube,Product Demo,3,0,0.0,7.74
+351,2026-01-27,YouTube,Video Awareness,4,0,0.0,24.02
+351,2026-01-28,YouTube,Video Awareness,5,1,298.93,20.71
+352,2026-02-08,Instagram,Reels Campaign,1,0,0.0,9.34
+352,2026-02-09,Google Ads,Performance Max,2,0,0.0,17.59
+352,2026-02-10,Google Ads,Performance Max,3,0,0.0,26.9
+352,2026-02-11,Facebook Ads,Lead Generation,4,0,0.0,13.66
+352,2026-02-12,YouTube,Video Awareness,5,1,155.0,8.53
+353,2026-04-28,Email,Newsletter,1,0,0.0,19.96
+353,2026-04-29,Facebook Ads,Retargeting,2,0,0.0,23.24
+354,2026-04-24,Facebook Ads,Lead Generation,1,0,0.0,23.0
+354,2026-04-25,Email,Product Promotion,2,0,0.0,31.47
+354,2026-04-26,Instagram,Reels Campaign,3,1,397.8,23.59
+355,2026-03-31,Google Ads,Performance Max,1,0,0.0,30.61
+355,2026-04-01,Google Ads,Search Campaign,2,1,129.99,14.93
+356,2026-05-27,YouTube,Product Demo,1,0,0.0,10.32
+356,2026-05-28,Google Ads,Performance Max,2,0,0.0,27.48
+356,2026-05-29,Facebook Ads,Lead Generation,3,0,0.0,32.94
+356,2026-05-30,Email,Product Promotion,4,0,0.0,28.06
+356,2026-05-31,Email,Product Promotion,5,0,0.0,16.06
+357,2026-01-17,Email,Product Promotion,1,0,0.0,9.04
+357,2026-01-18,YouTube,Video Awareness,2,1,315.84,14.88
+358,2026-06-11,Email,Product Promotion,1,0,0.0,7.63
+358,2026-06-12,Google Ads,Performance Max,2,0,0.0,17.81
+358,2026-06-13,Email,Product Promotion,3,0,0.0,12.79
+359,2026-05-08,Email,Newsletter,1,0,0.0,10.4
+359,2026-05-09,Instagram,Reels Campaign,2,0,0.0,26.26
+359,2026-05-10,Email,Newsletter,3,0,0.0,5.05
+360,2026-04-16,Email,Newsletter,1,0,0.0,15.49
+360,2026-04-17,Google Ads,Search Campaign,2,0,0.0,5.34
+360,2026-04-18,YouTube,Product Demo,3,0,0.0,25.7
+360,2026-04-19,Email,Product Promotion,4,0,0.0,28.71
+360,2026-04-20,YouTube,Video Awareness,5,1,393.5,14.01
+361,2026-05-26,Email,Newsletter,1,0,0.0,5.87
+361,2026-05-27,Facebook Ads,Retargeting,2,0,0.0,10.82
+362,2026-05-18,YouTube,Product Demo,1,0,0.0,18.87
+362,2026-05-19,Email,Newsletter,2,0,0.0,32.83
+362,2026-05-20,Email,Product Promotion,3,0,0.0,30.05
+362,2026-05-21,Instagram,Influencer Campaign,4,0,0.0,21.95
+362,2026-05-22,Email,Newsletter,5,0,0.0,21.66
+363,2026-04-01,Instagram,Reels Campaign,1,0,0.0,9.48
+363,2026-04-02,Facebook Ads,Retargeting,2,0,0.0,15.17
+363,2026-04-03,YouTube,Product Demo,3,1,560.17,23.8
+364,2026-03-22,Instagram,Reels Campaign,1,0,0.0,13.14
+364,2026-03-23,YouTube,Video Awareness,2,0,0.0,19.91
+364,2026-03-24,Email,Product Promotion,3,0,0.0,16.15
+365,2026-01-10,Instagram,Influencer Campaign,1,0,0.0,32.4
+365,2026-01-11,Google Ads,Performance Max,2,0,0.0,20.18
+365,2026-01-12,Facebook Ads,Lead Generation,3,0,0.0,32.15
+366,2026-03-21,Facebook Ads,Lead Generation,1,0,0.0,9.3
+366,2026-03-22,Instagram,Reels Campaign,2,0,0.0,29.66
+366,2026-03-23,YouTube,Video Awareness,3,0,0.0,11.16
+367,2026-06-02,Facebook Ads,Lead Generation,1,0,0.0,15.0
+367,2026-06-03,YouTube,Product Demo,2,0,0.0,8.09
+367,2026-06-04,Google Ads,Performance Max,3,0,0.0,5.67
+367,2026-06-05,Facebook Ads,Lead Generation,4,0,0.0,24.17
+367,2026-06-06,Google Ads,Search Campaign,5,0,0.0,14.63
+368,2026-02-08,Facebook Ads,Lead Generation,1,0,0.0,8.43
+368,2026-02-09,Facebook Ads,Retargeting,2,0,0.0,11.2
+368,2026-02-10,Instagram,Influencer Campaign,3,0,0.0,21.48
+368,2026-02-11,Google Ads,Performance Max,4,1,481.48,9.25
+369,2026-05-19,Google Ads,Performance Max,1,0,0.0,8.9
+369,2026-05-20,Facebook Ads,Lead Generation,2,0,0.0,32.1
+369,2026-05-21,YouTube,Video Awareness,3,0,0.0,8.18
+370,2026-06-02,Instagram,Influencer Campaign,1,0,0.0,23.88
+370,2026-06-03,Google Ads,Performance Max,2,0,0.0,23.49
+371,2026-04-30,YouTube,Product Demo,1,0,0.0,7.79
+371,2026-05-01,Email,Product Promotion,2,0,0.0,7.92
+371,2026-05-02,Email,Product Promotion,3,0,0.0,25.53
+371,2026-05-03,Instagram,Reels Campaign,4,0,0.0,19.12
+372,2026-04-11,YouTube,Product Demo,1,0,0.0,32.52
+372,2026-04-12,Email,Product Promotion,2,0,0.0,28.66
+372,2026-04-13,YouTube,Product Demo,3,1,97.25,18.6
+373,2026-02-13,Facebook Ads,Lead Generation,1,0,0.0,15.46
+373,2026-02-14,Instagram,Reels Campaign,2,1,311.24,20.24
+374,2026-06-01,Instagram,Reels Campaign,1,0,0.0,23.63
+374,2026-06-02,Google Ads,Performance Max,2,0,0.0,34.22
+374,2026-06-03,Facebook Ads,Lead Generation,3,0,0.0,6.98
+374,2026-06-04,Instagram,Influencer Campaign,4,0,0.0,29.42
+375,2026-05-27,Instagram,Influencer Campaign,1,0,0.0,8.43
+375,2026-05-28,Facebook Ads,Lead Generation,2,0,0.0,14.76
+375,2026-05-29,Email,Newsletter,3,0,0.0,29.66
+375,2026-05-30,Google Ads,Performance Max,4,0,0.0,14.24
+375,2026-05-31,Email,Newsletter,5,0,0.0,7.09
+376,2026-05-29,Facebook Ads,Lead Generation,1,0,0.0,24.08
+376,2026-05-30,Email,Newsletter,2,0,0.0,27.71
+376,2026-05-31,Google Ads,Performance Max,3,0,0.0,18.59
+376,2026-06-01,Facebook Ads,Retargeting,4,0,0.0,16.7
+376,2026-06-02,Google Ads,Performance Max,5,0,0.0,10.87
+377,2026-04-22,Instagram,Reels Campaign,1,0,0.0,32.45
+377,2026-04-23,YouTube,Product Demo,2,0,0.0,22.48
+377,2026-04-24,Facebook Ads,Retargeting,3,0,0.0,30.43
+377,2026-04-25,YouTube,Video Awareness,4,0,0.0,6.87
+378,2026-04-02,Email,Newsletter,1,0,0.0,13.47
+378,2026-04-03,YouTube,Product Demo,2,1,480.27,12.06
+379,2026-02-14,Email,Product Promotion,1,0,0.0,10.65
+379,2026-02-15,Instagram,Influencer Campaign,2,0,0.0,30.3
+379,2026-02-16,Instagram,Reels Campaign,3,0,0.0,30.2
+379,2026-02-17,Facebook Ads,Lead Generation,4,0,0.0,13.65
+380,2026-05-05,Google Ads,Search Campaign,1,0,0.0,34.25
+380,2026-05-06,Email,Product Promotion,2,0,0.0,7.54
+380,2026-05-07,Google Ads,Performance Max,3,0,0.0,30.8
+381,2026-04-09,Instagram,Reels Campaign,1,0,0.0,10.57
+381,2026-04-10,Instagram,Reels Campaign,2,0,0.0,22.34
+381,2026-04-11,YouTube,Product Demo,3,1,233.47,26.36
+382,2026-04-05,YouTube,Video Awareness,1,0,0.0,19.45
+382,2026-04-06,Instagram,Influencer Campaign,2,1,496.84,9.26
+383,2026-06-19,Instagram,Influencer Campaign,1,0,0.0,7.34
+383,2026-06-20,Instagram,Influencer Campaign,2,0,0.0,23.39
+383,2026-06-21,Email,Newsletter,3,0,0.0,21.05
+383,2026-06-22,Facebook Ads,Retargeting,4,0,0.0,19.07
+383,2026-06-23,Email,Product Promotion,5,0,0.0,22.22
+384,2026-06-02,Facebook Ads,Retargeting,1,0,0.0,26.81
+384,2026-06-03,YouTube,Product Demo,2,0,0.0,6.84
+384,2026-06-04,Facebook Ads,Lead Generation,3,0,0.0,22.34
+384,2026-06-05,Google Ads,Performance Max,4,0,0.0,24.69
+384,2026-06-06,Email,Newsletter,5,0,0.0,29.27
+385,2026-03-06,Instagram,Influencer Campaign,1,0,0.0,13.43
+385,2026-03-07,Google Ads,Search Campaign,2,0,0.0,5.43
+385,2026-03-08,Google Ads,Search Campaign,3,0,0.0,23.11
+385,2026-03-09,Email,Newsletter,4,1,290.77,24.77
+386,2026-01-09,Email,Newsletter,1,0,0.0,7.53
+386,2026-01-10,Facebook Ads,Lead Generation,2,0,0.0,22.87
+386,2026-01-11,Google Ads,Performance Max,3,0,0.0,30.13
+386,2026-01-12,Instagram,Influencer Campaign,4,1,215.63,28.11
+387,2026-06-14,Facebook Ads,Lead Generation,1,0,0.0,29.59
+387,2026-06-15,Email,Product Promotion,2,0,0.0,10.03
+387,2026-06-16,Facebook Ads,Lead Generation,3,1,351.47,19.29
+388,2026-03-15,Email,Product Promotion,1,0,0.0,18.46
+388,2026-03-16,Facebook Ads,Lead Generation,2,0,0.0,33.85
+388,2026-03-17,Facebook Ads,Retargeting,3,0,0.0,7.92
+388,2026-03-18,Instagram,Influencer Campaign,4,0,0.0,33.69
+388,2026-03-19,Instagram,Influencer Campaign,5,0,0.0,23.31
+389,2026-04-29,Facebook Ads,Lead Generation,1,0,0.0,27.47
+389,2026-04-30,YouTube,Video Awareness,2,0,0.0,20.6
+389,2026-05-01,Facebook Ads,Lead Generation,3,0,0.0,14.4
+389,2026-05-02,Instagram,Reels Campaign,4,0,0.0,25.18
+390,2026-06-25,Instagram,Influencer Campaign,1,0,0.0,11.58
+390,2026-06-26,Instagram,Reels Campaign,2,0,0.0,12.56
+391,2026-06-02,Email,Newsletter,1,0,0.0,30.06
+391,2026-06-03,Google Ads,Search Campaign,2,0,0.0,26.24
+392,2026-06-18,YouTube,Video Awareness,1,0,0.0,24.44
+392,2026-06-19,Google Ads,Search Campaign,2,0,0.0,31.88
+393,2026-03-12,Facebook Ads,Retargeting,1,0,0.0,25.77
+393,2026-03-13,Email,Newsletter,2,0,0.0,12.72
+393,2026-03-14,Google Ads,Search Campaign,3,0,0.0,13.32
+393,2026-03-15,Instagram,Influencer Campaign,4,0,0.0,16.48
+394,2026-02-15,Facebook Ads,Lead Generation,1,0,0.0,19.75
+394,2026-02-16,YouTube,Video Awareness,2,0,0.0,23.31
+395,2026-04-24,Google Ads,Search Campaign,1,0,0.0,8.1
+395,2026-04-25,Instagram,Influencer Campaign,2,0,0.0,7.11
+395,2026-04-26,Instagram,Reels Campaign,3,0,0.0,28.32
+395,2026-04-27,Email,Newsletter,4,0,0.0,31.9
+395,2026-04-28,Google Ads,Search Campaign,5,0,0.0,24.59
+396,2026-06-29,Email,Newsletter,1,0,0.0,16.74
+396,2026-06-30,Facebook Ads,Retargeting,2,1,615.75,20.46
+397,2026-01-01,Instagram,Influencer Campaign,1,0,0.0,25.68
+397,2026-01-02,YouTube,Product Demo,2,0,0.0,8.64
+397,2026-01-03,Email,Product Promotion,3,0,0.0,15.0
+397,2026-01-04,Email,Newsletter,4,0,0.0,17.02
+397,2026-01-05,Instagram,Influencer Campaign,5,0,0.0,15.96
+398,2026-03-16,YouTube,Video Awareness,1,0,0.0,10.3
+398,2026-03-17,Email,Newsletter,2,0,0.0,34.03
+399,2026-01-22,Email,Newsletter,1,0,0.0,18.14
+399,2026-01-23,YouTube,Video Awareness,2,0,0.0,9.2
+399,2026-01-24,Email,Newsletter,3,0,0.0,5.76
+399,2026-01-25,Facebook Ads,Lead Generation,4,0,0.0,19.68
+400,2026-01-05,Instagram,Reels Campaign,1,0,0.0,6.68
+400,2026-01-06,YouTube,Video Awareness,2,0,0.0,17.17
+400,2026-01-07,YouTube,Product Demo,3,0,0.0,29.21
+400,2026-01-08,YouTube,Video Awareness,4,1,576.01,33.2
+401,2026-06-17,YouTube,Video Awareness,1,0,0.0,32.22
+401,2026-06-18,Google Ads,Search Campaign,2,0,0.0,12.28
+401,2026-06-19,Google Ads,Performance Max,3,1,440.62,5.43
+402,2026-06-01,Instagram,Reels Campaign,1,0,0.0,29.52
+402,2026-06-02,Google Ads,Search Campaign,2,1,535.53,19.91
+403,2026-06-23,YouTube,Video Awareness,1,0,0.0,8.62
+403,2026-06-24,Instagram,Reels Campaign,2,0,0.0,14.65
+404,2026-01-31,Instagram,Reels Campaign,1,0,0.0,27.73
+404,2026-02-01,Facebook Ads,Retargeting,2,1,395.44,25.89
+405,2026-06-11,YouTube,Video Awareness,1,0,0.0,28.33
+405,2026-06-12,Google Ads,Search Campaign,2,0,0.0,31.39
+405,2026-06-13,Google Ads,Search Campaign,3,0,0.0,5.19
+406,2026-03-14,Email,Product Promotion,1,0,0.0,29.22
+406,2026-03-15,Instagram,Reels Campaign,2,0,0.0,25.77
+407,2026-02-14,Email,Newsletter,1,0,0.0,6.13
+407,2026-02-15,Instagram,Reels Campaign,2,0,0.0,26.52
+407,2026-02-16,Instagram,Influencer Campaign,3,0,0.0,23.82
+408,2026-01-25,Instagram,Reels Campaign,1,0,0.0,30.88
+408,2026-01-26,Instagram,Reels Campaign,2,0,0.0,18.93
+408,2026-01-27,Google Ads,Search Campaign,3,0,0.0,13.29
+408,2026-01-28,YouTube,Video Awareness,4,0,0.0,8.38
+409,2026-02-23,Instagram,Influencer Campaign,1,0,0.0,15.03
+409,2026-02-24,Google Ads,Search Campaign,2,0,0.0,6.3
+409,2026-02-25,YouTube,Video Awareness,3,0,0.0,32.75
+409,2026-02-26,Google Ads,Search Campaign,4,0,0.0,9.74
+409,2026-02-27,Facebook Ads,Lead Generation,5,0,0.0,19.55
+410,2026-06-01,YouTube,Product Demo,1,0,0.0,17.57
+410,2026-06-02,Email,Newsletter,2,0,0.0,11.9
+411,2026-02-26,Facebook Ads,Lead Generation,1,0,0.0,22.55
+411,2026-02-27,Facebook Ads,Lead Generation,2,0,0.0,31.71
+411,2026-02-28,Instagram,Influencer Campaign,3,0,0.0,11.48
+411,2026-03-01,Google Ads,Performance Max,4,1,292.89,10.34
+412,2026-02-02,Email,Product Promotion,1,0,0.0,22.06
+412,2026-02-03,YouTube,Product Demo,2,0,0.0,9.1
+412,2026-02-04,Facebook Ads,Retargeting,3,1,177.58,18.76
+413,2026-06-13,YouTube,Video Awareness,1,0,0.0,32.17
+413,2026-06-14,Email,Product Promotion,2,0,0.0,7.59
+413,2026-06-15,Email,Newsletter,3,0,0.0,30.87
+414,2026-03-25,YouTube,Video Awareness,1,0,0.0,11.67
+414,2026-03-26,Facebook Ads,Lead Generation,2,0,0.0,32.41
+414,2026-03-27,Email,Newsletter,3,0,0.0,17.53
+414,2026-03-28,Email,Product Promotion,4,0,0.0,6.2
+414,2026-03-29,Facebook Ads,Lead Generation,5,0,0.0,27.0
+415,2026-03-03,Instagram,Influencer Campaign,1,0,0.0,27.59
+415,2026-03-04,Instagram,Reels Campaign,2,0,0.0,33.5
+415,2026-03-05,Email,Newsletter,3,0,0.0,15.75
+415,2026-03-06,YouTube,Video Awareness,4,0,0.0,24.43
+415,2026-03-07,Instagram,Reels Campaign,5,1,461.35,5.48
+416,2026-04-14,YouTube,Product Demo,1,0,0.0,31.15
+416,2026-04-15,Email,Newsletter,2,0,0.0,26.12
+416,2026-04-16,Google Ads,Search Campaign,3,0,0.0,30.81
+416,2026-04-17,Instagram,Influencer Campaign,4,0,0.0,16.55
+416,2026-04-18,Email,Product Promotion,5,1,249.06,20.93
+417,2026-01-15,Email,Product Promotion,1,0,0.0,32.3
+417,2026-01-16,Google Ads,Search Campaign,2,0,0.0,31.64
+417,2026-01-17,YouTube,Product Demo,3,0,0.0,16.49
+418,2026-05-24,Facebook Ads,Lead Generation,1,0,0.0,21.82
+418,2026-05-25,Google Ads,Performance Max,2,0,0.0,9.15
+419,2026-05-29,Instagram,Reels Campaign,1,0,0.0,26.09
+419,2026-05-30,Email,Product Promotion,2,0,0.0,14.61
+419,2026-05-31,Email,Product Promotion,3,0,0.0,20.11
+420,2026-02-01,Google Ads,Performance Max,1,0,0.0,20.96
+420,2026-02-02,Facebook Ads,Retargeting,2,0,0.0,18.56
+420,2026-02-03,Instagram,Reels Campaign,3,0,0.0,29.0
+420,2026-02-04,Instagram,Influencer Campaign,4,0,0.0,10.65
+421,2026-03-15,Google Ads,Search Campaign,1,0,0.0,7.31
+421,2026-03-16,YouTube,Video Awareness,2,0,0.0,13.28
+422,2026-06-24,Google Ads,Performance Max,1,0,0.0,8.96
+422,2026-06-25,Facebook Ads,Lead Generation,2,0,0.0,17.6
+422,2026-06-26,YouTube,Video Awareness,3,0,0.0,13.75
+422,2026-06-27,Google Ads,Search Campaign,4,0,0.0,5.66
+422,2026-06-28,Instagram,Influencer Campaign,5,0,0.0,30.05
+423,2026-05-16,Instagram,Influencer Campaign,1,0,0.0,18.36
+423,2026-05-17,Email,Product Promotion,2,0,0.0,22.02
+423,2026-05-18,Email,Product Promotion,3,0,0.0,10.15
+423,2026-05-19,Instagram,Influencer Campaign,4,0,0.0,11.8
+423,2026-05-20,Email,Newsletter,5,0,0.0,34.12
+424,2026-02-11,Facebook Ads,Lead Generation,1,0,0.0,13.56
+424,2026-02-12,Instagram,Reels Campaign,2,0,0.0,30.18
+424,2026-02-13,Google Ads,Search Campaign,3,0,0.0,9.84
+425,2026-04-23,YouTube,Video Awareness,1,0,0.0,10.53
+425,2026-04-24,Instagram,Reels Campaign,2,1,637.47,24.97
+426,2026-01-07,Instagram,Reels Campaign,1,0,0.0,19.98
+426,2026-01-08,YouTube,Product Demo,2,0,0.0,33.43
+426,2026-01-09,Instagram,Influencer Campaign,3,0,0.0,9.68
+426,2026-01-10,Google Ads,Performance Max,4,0,0.0,24.42
+427,2026-05-25,YouTube,Product Demo,1,0,0.0,32.67
+427,2026-05-26,YouTube,Product Demo,2,0,0.0,25.67
+427,2026-05-27,Email,Newsletter,3,0,0.0,32.01
+427,2026-05-28,YouTube,Video Awareness,4,0,0.0,25.34
+427,2026-05-29,Email,Product Promotion,5,0,0.0,14.24
+428,2026-06-14,Instagram,Influencer Campaign,1,0,0.0,20.79
+428,2026-06-15,Google Ads,Search Campaign,2,0,0.0,10.87
+428,2026-06-16,Google Ads,Search Campaign,3,1,333.91,21.15
+429,2026-04-03,Google Ads,Performance Max,1,0,0.0,26.48
+429,2026-04-04,Facebook Ads,Retargeting,2,0,0.0,16.09
+429,2026-04-05,Email,Product Promotion,3,0,0.0,5.37
+429,2026-04-06,YouTube,Product Demo,4,0,0.0,15.54
+429,2026-04-07,YouTube,Video Awareness,5,0,0.0,31.23
+430,2026-04-24,Email,Product Promotion,1,0,0.0,29.17
+430,2026-04-25,Instagram,Influencer Campaign,2,0,0.0,26.86
+430,2026-04-26,YouTube,Video Awareness,3,1,414.69,9.19
+431,2026-03-27,Facebook Ads,Retargeting,1,0,0.0,33.8
+431,2026-03-28,Instagram,Influencer Campaign,2,0,0.0,7.65
+431,2026-03-29,YouTube,Video Awareness,3,1,235.8,24.16
+432,2026-05-22,Email,Product Promotion,1,0,0.0,29.68
+432,2026-05-23,Email,Product Promotion,2,0,0.0,30.04
+432,2026-05-24,Google Ads,Performance Max,3,0,0.0,19.82
+432,2026-05-25,Google Ads,Search Campaign,4,0,0.0,11.74
+432,2026-05-26,Facebook Ads,Retargeting,5,0,0.0,9.62
+433,2026-06-15,Google Ads,Performance Max,1,0,0.0,8.58
+433,2026-06-16,Email,Newsletter,2,0,0.0,19.79
+433,2026-06-17,Facebook Ads,Retargeting,3,0,0.0,22.97
+433,2026-06-18,Google Ads,Performance Max,4,0,0.0,22.43
+433,2026-06-19,YouTube,Product Demo,5,1,437.96,31.05
+434,2026-01-05,Facebook Ads,Lead Generation,1,0,0.0,9.89
+434,2026-01-06,Email,Product Promotion,2,0,0.0,9.38
+435,2026-06-12,Facebook Ads,Retargeting,1,0,0.0,15.68
+435,2026-06-13,Google Ads,Search Campaign,2,0,0.0,13.75
+435,2026-06-14,Facebook Ads,Lead Generation,3,0,0.0,20.42
+436,2026-03-24,Instagram,Influencer Campaign,1,0,0.0,29.8
+436,2026-03-25,Google Ads,Performance Max,2,0,0.0,13.14
+437,2026-02-06,Instagram,Influencer Campaign,1,0,0.0,20.55
+437,2026-02-07,Facebook Ads,Lead Generation,2,1,314.84,28.36
+438,2026-02-18,Facebook Ads,Lead Generation,1,0,0.0,21.76
+438,2026-02-19,Instagram,Reels Campaign,2,0,0.0,17.52
+439,2026-05-03,YouTube,Video Awareness,1,0,0.0,25.73
+439,2026-05-04,YouTube,Product Demo,2,1,587.14,29.51
+440,2026-02-26,Email,Newsletter,1,0,0.0,25.83
+440,2026-02-27,Google Ads,Search Campaign,2,0,0.0,14.22
+440,2026-02-28,YouTube,Video Awareness,3,1,124.8,8.91
+441,2026-04-21,Google Ads,Search Campaign,1,0,0.0,8.23
+441,2026-04-22,Instagram,Reels Campaign,2,1,597.86,19.07
+442,2026-01-25,Facebook Ads,Lead Generation,1,0,0.0,32.6
+442,2026-01-26,Google Ads,Search Campaign,2,0,0.0,22.63
+443,2026-03-13,Email,Newsletter,1,0,0.0,15.44
+443,2026-03-14,Google Ads,Search Campaign,2,0,0.0,30.65
+443,2026-03-15,Google Ads,Search Campaign,3,0,0.0,20.15
+444,2026-05-16,YouTube,Product Demo,1,0,0.0,10.75
+444,2026-05-17,Email,Newsletter,2,1,509.79,10.15
+445,2026-05-02,YouTube,Product Demo,1,0,0.0,22.68
+445,2026-05-03,YouTube,Product Demo,2,1,141.17,25.21
+446,2026-04-30,Instagram,Influencer Campaign,1,0,0.0,9.08
+446,2026-05-01,Instagram,Reels Campaign,2,0,0.0,26.14
+446,2026-05-02,Instagram,Influencer Campaign,3,0,0.0,7.47
+446,2026-05-03,Email,Product Promotion,4,0,0.0,8.47
+446,2026-05-04,Facebook Ads,Retargeting,5,1,499.62,18.71
+447,2026-02-18,Instagram,Influencer Campaign,1,0,0.0,31.84
+447,2026-02-19,Facebook Ads,Retargeting,2,0,0.0,33.17
+447,2026-02-20,YouTube,Product Demo,3,0,0.0,10.38
+448,2026-06-23,Facebook Ads,Retargeting,1,0,0.0,9.3
+448,2026-06-24,Instagram,Reels Campaign,2,1,637.22,25.85
+449,2026-02-21,Facebook Ads,Lead Generation,1,0,0.0,34.72
+449,2026-02-22,Google Ads,Performance Max,2,0,0.0,11.99
+450,2026-06-14,Facebook Ads,Retargeting,1,0,0.0,15.68
+450,2026-06-15,Email,Product Promotion,2,0,0.0,34.63
+450,2026-06-16,Instagram,Influencer Campaign,3,0,0.0,9.42
+450,2026-06-17,Facebook Ads,Retargeting,4,0,0.0,8.24
+450,2026-06-18,Email,Newsletter,5,0,0.0,19.68
+451,2026-05-08,Google Ads,Performance Max,1,0,0.0,34.16
+451,2026-05-09,Email,Product Promotion,2,0,0.0,23.14
+451,2026-05-10,YouTube,Video Awareness,3,0,0.0,9.58
+452,2026-05-07,Email,Product Promotion,1,0,0.0,11.06
+452,2026-05-08,Instagram,Influencer Campaign,2,0,0.0,19.71
+453,2026-04-21,YouTube,Product Demo,1,0,0.0,8.57
+453,2026-04-22,Instagram,Influencer Campaign,2,0,0.0,14.44
+453,2026-04-23,Google Ads,Search Campaign,3,0,0.0,18.28
+453,2026-04-24,Email,Product Promotion,4,0,0.0,5.99
+454,2026-05-05,Instagram,Influencer Campaign,1,0,0.0,22.07
+454,2026-05-06,Google Ads,Performance Max,2,0,0.0,24.8
+454,2026-05-07,Email,Newsletter,3,0,0.0,19.28
+455,2026-04-07,Facebook Ads,Retargeting,1,0,0.0,15.58
+455,2026-04-08,Instagram,Reels Campaign,2,0,0.0,14.61
+456,2026-05-30,Google Ads,Performance Max,1,0,0.0,31.74
+456,2026-05-31,Facebook Ads,Retargeting,2,1,324.04,16.42
+457,2026-06-26,Facebook Ads,Retargeting,1,0,0.0,14.15
+457,2026-06-27,Email,Product Promotion,2,0,0.0,10.09
+457,2026-06-28,Facebook Ads,Retargeting,3,0,0.0,6.12
+457,2026-06-29,Email,Product Promotion,4,0,0.0,22.04
+457,2026-06-30,Instagram,Reels Campaign,5,1,476.7,13.0
+458,2026-01-26,Facebook Ads,Retargeting,1,0,0.0,11.18
+458,2026-01-27,Facebook Ads,Retargeting,2,0,0.0,20.08
+458,2026-01-28,Instagram,Influencer Campaign,3,0,0.0,10.0
+458,2026-01-29,YouTube,Product Demo,4,0,0.0,15.9
+459,2026-05-18,Instagram,Influencer Campaign,1,0,0.0,12.95
+459,2026-05-19,YouTube,Product Demo,2,0,0.0,34.89
+459,2026-05-20,Email,Newsletter,3,1,436.01,29.14
+460,2026-05-26,Instagram,Reels Campaign,1,0,0.0,19.26
+460,2026-05-27,Facebook Ads,Lead Generation,2,0,0.0,15.42
+461,2026-04-17,Instagram,Influencer Campaign,1,0,0.0,23.75
+461,2026-04-18,Facebook Ads,Lead Generation,2,0,0.0,25.15
+461,2026-04-19,Email,Newsletter,3,0,0.0,31.43
+461,2026-04-20,Facebook Ads,Lead Generation,4,0,0.0,22.31
+462,2026-05-25,Facebook Ads,Lead Generation,1,0,0.0,6.8
+462,2026-05-26,Email,Newsletter,2,0,0.0,15.93
+462,2026-05-27,YouTube,Product Demo,3,0,0.0,12.21
+462,2026-05-28,YouTube,Product Demo,4,0,0.0,30.32
+462,2026-05-29,YouTube,Video Awareness,5,0,0.0,14.56
+463,2026-02-11,YouTube,Product Demo,1,0,0.0,23.04
+463,2026-02-12,Facebook Ads,Lead Generation,2,0,0.0,12.15
+463,2026-02-13,Facebook Ads,Retargeting,3,1,219.98,10.76
+464,2026-03-11,Instagram,Influencer Campaign,1,0,0.0,12.75
+464,2026-03-12,YouTube,Video Awareness,2,0,0.0,24.76
+464,2026-03-13,Instagram,Reels Campaign,3,0,0.0,24.33
+464,2026-03-14,YouTube,Product Demo,4,0,0.0,33.91
+464,2026-03-15,Facebook Ads,Lead Generation,5,1,111.54,28.47
+465,2026-04-04,Email,Product Promotion,1,0,0.0,31.57
+465,2026-04-05,YouTube,Video Awareness,2,0,0.0,33.29
+465,2026-04-06,YouTube,Video Awareness,3,0,0.0,12.08
+465,2026-04-07,Instagram,Influencer Campaign,4,0,0.0,20.66
+466,2026-05-30,YouTube,Video Awareness,1,0,0.0,29.18
+466,2026-05-31,Facebook Ads,Lead Generation,2,0,0.0,33.07
+466,2026-06-01,Google Ads,Search Campaign,3,0,0.0,9.33
+466,2026-06-02,YouTube,Product Demo,4,0,0.0,11.42
+466,2026-06-03,Facebook Ads,Retargeting,5,0,0.0,18.18
+467,2026-01-29,Instagram,Reels Campaign,1,0,0.0,17.71
+467,2026-01-30,Facebook Ads,Lead Generation,2,1,581.28,33.9
+468,2026-06-05,Instagram,Reels Campaign,1,0,0.0,27.18
+468,2026-06-06,Facebook Ads,Lead Generation,2,0,0.0,25.72
+468,2026-06-07,Facebook Ads,Retargeting,3,0,0.0,12.59
+468,2026-06-08,Email,Product Promotion,4,1,626.34,14.28
+469,2026-04-24,Instagram,Influencer Campaign,1,0,0.0,32.29
+469,2026-04-25,Facebook Ads,Retargeting,2,0,0.0,32.83
+470,2026-02-11,Google Ads,Performance Max,1,0,0.0,23.94
+470,2026-02-12,YouTube,Product Demo,2,0,0.0,28.68
+470,2026-02-13,Facebook Ads,Retargeting,3,0,0.0,30.99
+470,2026-02-14,Facebook Ads,Retargeting,4,0,0.0,19.13
+471,2026-06-28,Email,Product Promotion,1,0,0.0,6.99
+471,2026-06-29,YouTube,Product Demo,2,0,0.0,23.06
+471,2026-06-30,YouTube,Video Awareness,3,0,0.0,18.6
+471,2026-07-01,YouTube,Video Awareness,4,1,445.58,27.86
+472,2026-01-22,Email,Newsletter,1,0,0.0,12.49
+472,2026-01-23,Google Ads,Performance Max,2,0,0.0,30.41
+472,2026-01-24,Instagram,Influencer Campaign,3,0,0.0,28.78
+472,2026-01-25,Email,Newsletter,4,0,0.0,18.54
+472,2026-01-26,Facebook Ads,Retargeting,5,1,471.86,12.82
+473,2026-05-27,Google Ads,Search Campaign,1,0,0.0,33.44
+473,2026-05-28,Instagram,Influencer Campaign,2,0,0.0,32.21
+473,2026-05-29,Google Ads,Search Campaign,3,0,0.0,10.95
+473,2026-05-30,YouTube,Product Demo,4,1,432.26,6.49
+474,2026-01-31,Google Ads,Performance Max,1,0,0.0,20.78
+474,2026-02-01,Facebook Ads,Retargeting,2,0,0.0,29.82
+474,2026-02-02,YouTube,Video Awareness,3,1,486.73,8.56
+475,2026-06-03,Facebook Ads,Lead Generation,1,0,0.0,29.72
+475,2026-06-04,Instagram,Influencer Campaign,2,0,0.0,17.55
+475,2026-06-05,Google Ads,Search Campaign,3,0,0.0,28.77
+475,2026-06-06,YouTube,Product Demo,4,1,229.23,13.71
+476,2026-01-03,Facebook Ads,Retargeting,1,0,0.0,31.14
+476,2026-01-04,Email,Product Promotion,2,0,0.0,25.61
+476,2026-01-05,Instagram,Influencer Campaign,3,0,0.0,26.25
+477,2026-03-27,Google Ads,Performance Max,1,0,0.0,19.13
+477,2026-03-28,Google Ads,Search Campaign,2,0,0.0,34.9
+478,2026-03-19,Facebook Ads,Lead Generation,1,0,0.0,25.14
+478,2026-03-20,Email,Newsletter,2,0,0.0,34.04
+479,2026-04-30,Facebook Ads,Retargeting,1,0,0.0,14.52
+479,2026-05-01,Instagram,Reels Campaign,2,0,0.0,9.25
+479,2026-05-02,YouTube,Product Demo,3,1,637.75,14.4
+480,2026-06-06,Email,Product Promotion,1,0,0.0,32.8
+480,2026-06-07,YouTube,Video Awareness,2,0,0.0,18.07
+480,2026-06-08,Facebook Ads,Retargeting,3,0,0.0,14.47
+480,2026-06-09,YouTube,Video Awareness,4,0,0.0,27.91
+481,2026-04-30,Google Ads,Performance Max,1,0,0.0,34.86
+481,2026-05-01,Google Ads,Performance Max,2,0,0.0,6.22
+481,2026-05-02,Facebook Ads,Retargeting,3,0,0.0,34.66
+481,2026-05-03,Google Ads,Search Campaign,4,0,0.0,18.73
+481,2026-05-04,Facebook Ads,Lead Generation,5,0,0.0,30.38
+482,2026-03-14,Facebook Ads,Retargeting,1,0,0.0,10.05
+482,2026-03-15,Facebook Ads,Lead Generation,2,1,457.99,21.9
+483,2026-04-17,Instagram,Influencer Campaign,1,0,0.0,12.38
+483,2026-04-18,Instagram,Influencer Campaign,2,0,0.0,25.31
+484,2026-02-01,Facebook Ads,Lead Generation,1,0,0.0,22.71
+484,2026-02-02,YouTube,Video Awareness,2,0,0.0,30.11
+485,2026-06-18,Google Ads,Performance Max,1,0,0.0,23.85
+485,2026-06-19,YouTube,Video Awareness,2,0,0.0,22.83
+486,2026-05-26,YouTube,Product Demo,1,0,0.0,30.9
+486,2026-05-27,Email,Newsletter,2,0,0.0,14.7
+486,2026-05-28,YouTube,Product Demo,3,0,0.0,27.31
+486,2026-05-29,Facebook Ads,Lead Generation,4,1,225.44,7.78
+487,2026-06-17,Google Ads,Performance Max,1,0,0.0,13.96
+487,2026-06-18,YouTube,Product Demo,2,0,0.0,27.08
+487,2026-06-19,Google Ads,Search Campaign,3,0,0.0,32.11
+487,2026-06-20,Email,Newsletter,4,0,0.0,15.77
+487,2026-06-21,Facebook Ads,Retargeting,5,1,372.21,29.96
+488,2026-04-05,YouTube,Product Demo,1,0,0.0,18.02
+488,2026-04-06,Instagram,Influencer Campaign,2,0,0.0,7.79
+488,2026-04-07,Instagram,Reels Campaign,3,0,0.0,34.2
+488,2026-04-08,Instagram,Reels Campaign,4,0,0.0,24.43
+488,2026-04-09,Email,Newsletter,5,0,0.0,32.92
+489,2026-02-02,Instagram,Reels Campaign,1,0,0.0,14.01
+489,2026-02-03,Google Ads,Performance Max,2,0,0.0,20.69
+489,2026-02-04,YouTube,Video Awareness,3,0,0.0,22.06
+489,2026-02-05,Facebook Ads,Lead Generation,4,0,0.0,32.52
+490,2026-05-30,Instagram,Reels Campaign,1,0,0.0,20.1
+490,2026-05-31,Instagram,Influencer Campaign,2,0,0.0,27.22
+490,2026-06-01,Email,Newsletter,3,0,0.0,10.39
+490,2026-06-02,YouTube,Video Awareness,4,0,0.0,30.29
+490,2026-06-03,Facebook Ads,Retargeting,5,1,579.75,7.5
+491,2026-03-09,Instagram,Reels Campaign,1,0,0.0,32.54
+491,2026-03-10,Instagram,Reels Campaign,2,0,0.0,11.33
+491,2026-03-11,Email,Product Promotion,3,0,0.0,27.41
+491,2026-03-12,Email,Newsletter,4,1,140.61,31.15
+492,2026-06-17,Facebook Ads,Retargeting,1,0,0.0,25.75
+492,2026-06-18,Google Ads,Performance Max,2,0,0.0,14.08
+493,2026-06-28,YouTube,Video Awareness,1,0,0.0,30.77
+493,2026-06-29,Google Ads,Search Campaign,2,0,0.0,19.43
+493,2026-06-30,Google Ads,Performance Max,3,0,0.0,24.49
+493,2026-07-01,Google Ads,Search Campaign,4,0,0.0,30.26
+493,2026-07-02,YouTube,Product Demo,5,0,0.0,7.58
+494,2026-02-09,Instagram,Influencer Campaign,1,0,0.0,18.36
+494,2026-02-10,Google Ads,Performance Max,2,0,0.0,19.14
+494,2026-02-11,Google Ads,Search Campaign,3,0,0.0,22.56
+495,2026-06-11,Instagram,Influencer Campaign,1,0,0.0,17.95
+495,2026-06-12,YouTube,Product Demo,2,0,0.0,30.46
+495,2026-06-13,Google Ads,Performance Max,3,0,0.0,6.11
+495,2026-06-14,Google Ads,Performance Max,4,0,0.0,19.58
+496,2026-03-22,Email,Product Promotion,1,0,0.0,13.04
+496,2026-03-23,Instagram,Reels Campaign,2,0,0.0,31.67
+496,2026-03-24,Instagram,Influencer Campaign,3,0,0.0,19.84
+497,2026-03-01,Email,Product Promotion,1,0,0.0,22.63
+497,2026-03-02,Google Ads,Performance Max,2,0,0.0,32.65
+497,2026-03-03,Facebook Ads,Retargeting,3,0,0.0,8.93
+497,2026-03-04,Google Ads,Performance Max,4,0,0.0,26.69
+497,2026-03-05,Facebook Ads,Retargeting,5,0,0.0,33.79
+498,2026-06-20,Email,Newsletter,1,0,0.0,10.2
+498,2026-06-21,YouTube,Video Awareness,2,0,0.0,23.17
+498,2026-06-22,Email,Product Promotion,3,0,0.0,28.8
+498,2026-06-23,Facebook Ads,Lead Generation,4,0,0.0,14.11
+498,2026-06-24,Email,Newsletter,5,0,0.0,21.7
+499,2026-05-09,YouTube,Product Demo,1,0,0.0,6.91
+499,2026-05-10,Facebook Ads,Lead Generation,2,0,0.0,8.42
+499,2026-05-11,Google Ads,Search Campaign,3,0,0.0,8.62
+499,2026-05-12,YouTube,Product Demo,4,1,646.39,19.59
+500,2026-02-08,Email,Newsletter,1,0,0.0,31.21
+500,2026-02-09,Instagram,Influencer Campaign,2,0,0.0,26.19

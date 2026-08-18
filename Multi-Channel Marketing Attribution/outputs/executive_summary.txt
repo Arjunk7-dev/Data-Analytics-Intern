@@ -1,0 +1,37 @@
+MULTI-CHANNEL MARKETING ATTRIBUTION
+
+=============================================
+
+EXECUTIVE KPIs
+---------------------------------------------
+Total Customers       : 500
+Total Conversions     : 203
+Conversion Rate       : 40.60%
+Total Revenue         : $74,138.59
+Total Marketing Cost  : $35,693.67
+Overall ROAS          : 2.08x
+Overall ROI           : 107.71%
+
+KEY BUSINESS INSIGHTS
+---------------------------------------------
+1. Highest revenue channel:
+   Instagram ($18,505.84)
+
+2. Highest ROI channel:
+   YouTube (155.66%)
+
+3. First-touch leader:
+   Instagram (49.00 attributed conversions)
+
+4. Last-touch leader:
+   YouTube (48.00 attributed conversions)
+
+5. Linear attribution leader:
+   Facebook Ads (46.67 attributed conversions)
+
+RECOMMENDATION
+---------------------------------------------
+Use attribution models together rather than relying on one model.
+First-touch is useful for acquisition analysis, last-touch is useful
+for conversion/closing analysis, and linear attribution gives a more
+balanced view of the complete customer journey.
