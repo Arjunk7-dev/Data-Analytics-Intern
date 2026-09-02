@@ -1,0 +1,7 @@
+TASK 4 – WEBSITE TRAFFIC SOURCES
+
+Project Type: Data Analytics / Exploratory Data Analysis
+Dataset Records: 600
+Period: January 2025 to December 2025
+
+The project analyzes website users, sessions, bounce rate, conversions and revenue across six traffic sources. Six visualizations and automated business insights are included in the output folder.
